@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+mlruns/
+mlflow.db
+data/raw/*.csv
+data/processed/*.csv
+*.h5
+*.keras
+*.pkl
+.DS_Store
+.env
