@@ -1,0 +1,1705 @@
+Age,Gender,Academic_Level,Country,Avg_Daily_Usage_Hours,Most_Used_Platform,Affects_Academic_Performance,Sleep_Hours_Per_Night,Mental_Health_Score,Overall_Impact
+21,Male,Undergraduate,Other,4.0,Facebook,No,6.7,6.8,Neutral
+23,Female,Undergraduate,Other,1.6,Linkedin,No,8.6,7.6,Positive
+22,Male,Graduate,Canada,4.6,Instagram,No,6.7,7.0,Neutral
+18,Male,Undergraduate,Other,7.0,Snapchat,Yes,5.4,5.3,Negative
+24,Female,High School,Other,7.5,Facebook,Yes,5.0,4.4,Negative
+19,Female,High School,Other,4.1,Twitter,Yes,6.8,6.8,Neutral
+22,Female,Graduate,Other,8.0,Instagram,Yes,5.2,5.3,Negative
+21,Female,Graduate,Other,6.0,Facebook,Yes,5.7,4.7,Negative
+24,Male,Undergraduate,Usa,4.7,Youtube,No,7.0,6.2,Neutral
+19,Male,High School,Other,3.6,Tiktok,No,8.1,8.6,Positive
+18,Male,Graduate,Other,4.1,Linkedin,No,7.3,6.8,Neutral
+18,Male,High School,Other,7.6,Snapchat,Yes,5.3,5.5,Negative
+20,Male,Undergraduate,Other,2.4,Facebook,No,8.8,8.5,Positive
+23,Female,Undergraduate,Other,6.2,Linkedin,No,5.3,5.4,Negative
+24,Male,Graduate,India,2.7,Instagram,No,8.6,7.8,Positive
+18,Female,Graduate,Other,5.2,Twitter,Yes,7.0,6.3,Neutral
+22,Female,Graduate,Usa,6.5,Youtube,Yes,5.4,5.0,Negative
+21,Male,High School,Australia,6.8,Youtube,Yes,5.7,5.0,Negative
+21,Male,Graduate,Canada,6.9,Facebook,Yes,5.9,5.0,Negative
+20,Male,Undergraduate,Other,5.5,Instagram,No,6.8,6.8,Neutral
+23,Female,High School,Other,2.0,Facebook,No,7.9,7.1,Positive
+19,Female,Undergraduate,Other,5.1,Snapchat,Yes,7.1,6.5,Neutral
+24,Male,Undergraduate,Other,2.0,Facebook,Yes,7.8,8.5,Positive
+23,Male,Undergraduate,India,2.0,Tiktok,No,7.2,8.6,Positive
+23,Female,Graduate,Other,7.1,Linkedin,Yes,5.4,5.1,Negative
+21,Male,Undergraduate,Other,6.2,Instagram,Yes,4.7,5.7,Negative
+20,Female,Undergraduate,Other,2.8,Linkedin,No,8.3,8.2,Positive
+21,Female,High School,Other,7.4,Tiktok,Yes,4.6,4.7,Negative
+20,Female,Graduate,Usa,5.6,Tiktok,Yes,5.7,5.1,Negative
+23,Female,Undergraduate,Usa,2.7,Youtube,No,7.8,7.7,Positive
+20,Male,High School,Australia,7.3,Youtube,No,6.0,5.7,Negative
+24,Male,Graduate,Other,2.3,Snapchat,No,8.2,8.1,Positive
+19,Male,High School,India,5.6,Linkedin,No,6.9,6.6,Neutral
+22,Female,Graduate,India,7.5,Facebook,Yes,5.2,4.0,Negative
+24,Male,High School,Uk,5.9,Tiktok,No,5.9,4.9,Negative
+18,Male,Undergraduate,Uk,6.8,Instagram,Yes,5.5,4.2,Negative
+23,Male,High School,Other,6.7,Snapchat,Yes,5.5,5.0,Negative
+22,Male,Graduate,Other,4.5,Instagram,No,6.1,6.6,Neutral
+22,Male,Graduate,Usa,5.7,Linkedin,Yes,6.8,6.3,Neutral
+19,Female,Undergraduate,Other,2.3,Facebook,No,8.0,8.5,Positive
+24,Male,Undergraduate,Other,8.3,Twitter,Yes,5.5,4.3,Negative
+21,Female,Undergraduate,Other,6.5,Twitter,Yes,5.7,4.2,Negative
+22,Female,Graduate,Other,6.9,Twitter,Yes,5.3,4.5,Negative
+20,Male,Undergraduate,Other,8.1,Tiktok,No,4.5,5.7,Negative
+20,Female,High School,Other,7.2,Instagram,No,4.8,4.2,Negative
+20,Male,Graduate,Other,4.1,Twitter,Yes,6.6,6.7,Neutral
+18,Male,Graduate,Other,7.2,Linkedin,Yes,4.5,5.9,Negative
+19,Female,High School,Other,5.2,Twitter,No,7.5,6.4,Neutral
+20,Male,High School,Uk,7.4,Instagram,Yes,5.2,5.0,Negative
+21,Male,High School,Germany,3.6,Instagram,No,7.1,8.5,Positive
+22,Female,High School,Other,8.0,Youtube,Yes,5.4,4.7,Negative
+19,Female,Undergraduate,Other,7.9,Twitter,No,5.0,4.9,Negative
+21,Female,Undergraduate,India,6.8,Youtube,Yes,5.3,4.6,Negative
+22,Male,High School,Australia,7.3,Twitter,Yes,5.5,4.7,Negative
+21,Male,Undergraduate,Other,3.4,Linkedin,No,8.6,8.8,Positive
+21,Female,Graduate,Uk,4.4,Linkedin,Yes,6.4,6.6,Neutral
+22,Male,Graduate,Other,5.9,Twitter,No,4.7,5.4,Negative
+23,Male,Graduate,Uk,6.0,Tiktok,No,4.8,5.5,Negative
+24,Female,High School,Other,3.0,Tiktok,No,8.1,8.0,Positive
+19,Male,High School,Other,2.7,Instagram,No,8.5,7.6,Positive
+24,Male,Undergraduate,Other,1.7,Instagram,No,7.7,8.7,Positive
+22,Female,Graduate,Other,6.2,Youtube,Yes,5.3,5.5,Negative
+21,Male,Undergraduate,Other,1.8,Tiktok,No,7.9,8.1,Positive
+24,Female,High School,Other,7.1,Twitter,Yes,5.2,4.8,Negative
+20,Female,High School,India,6.5,Snapchat,Yes,5.7,4.1,Negative
+22,Male,High School,Other,7.6,Snapchat,Yes,5.9,6.0,Negative
+19,Female,High School,Other,4.9,Linkedin,No,6.8,6.6,Neutral
+24,Female,High School,Other,8.2,Instagram,No,5.3,4.4,Negative
+21,Male,Undergraduate,Other,5.2,Snapchat,Yes,6.4,6.1,Neutral
+19,Female,Graduate,Other,2.9,Instagram,No,7.9,7.7,Positive
+23,Female,High School,Other,4.4,Youtube,No,7.3,6.2,Neutral
+20,Female,Undergraduate,Other,4.0,Snapchat,No,7.5,7.2,Positive
+23,Male,High School,Other,6.4,Tiktok,Yes,5.2,4.6,Negative
+22,Male,Undergraduate,Uk,8.2,Facebook,Yes,4.6,4.1,Negative
+22,Male,Undergraduate,Other,5.1,Twitter,No,6.5,6.9,Neutral
+19,Male,Graduate,Other,2.5,Youtube,No,7.6,8.4,Positive
+22,Male,High School,Other,6.5,Facebook,No,5.8,5.5,Negative
+24,Female,Graduate,Australia,7.5,Youtube,Yes,4.7,5.3,Negative
+24,Male,Graduate,Other,3.2,Linkedin,No,7.1,8.6,Positive
+23,Male,Undergraduate,Germany,7.3,Facebook,Yes,5.7,5.3,Negative
+18,Female,High School,Usa,5.7,Instagram,No,5.1,4.9,Negative
+23,Female,Undergraduate,Other,4.7,Instagram,Yes,6.1,6.6,Neutral
+22,Male,Graduate,Other,5.9,Twitter,No,6.0,7.0,Neutral
+18,Male,High School,Other,7.4,Youtube,Yes,5.0,4.7,Negative
+18,Male,Undergraduate,India,8.4,Tiktok,Yes,5.9,5.3,Negative
+19,Male,Undergraduate,India,8.1,Instagram,Yes,4.8,4.1,Negative
+22,Female,Undergraduate,Other,3.6,Linkedin,No,8.6,8.6,Positive
+20,Male,High School,Canada,5.8,Twitter,Yes,5.6,5.5,Negative
+21,Female,Undergraduate,Usa,8.0,Snapchat,Yes,5.8,5.1,Negative
+23,Male,High School,India,5.7,Snapchat,No,5.9,5.2,Negative
+18,Male,Undergraduate,Australia,8.0,Tiktok,No,4.6,5.8,Negative
+23,Male,Undergraduate,Uk,3.7,Instagram,No,8.4,7.2,Positive
+20,Male,Undergraduate,Other,3.4,Facebook,Yes,8.6,8.7,Positive
+23,Female,Graduate,Australia,3.3,Facebook,Yes,8.6,8.3,Positive
+18,Female,Undergraduate,Canada,3.1,Snapchat,No,7.8,7.5,Positive
+21,Male,Graduate,Other,8.2,Linkedin,Yes,6.0,5.4,Negative
+20,Male,Graduate,Usa,4.1,Linkedin,No,7.2,6.8,Neutral
+18,Female,High School,Other,3.5,Tiktok,No,7.0,6.5,Neutral
+21,Male,High School,Other,5.9,Facebook,No,6.0,6.7,Neutral
+22,Male,High School,Germany,5.6,Youtube,Yes,5.6,5.7,Negative
+22,Male,Graduate,Canada,3.8,Youtube,No,7.5,7.9,Positive
+20,Male,Undergraduate,Other,3.8,Facebook,No,7.6,8.7,Positive
+21,Female,Graduate,Other,5.8,Facebook,Yes,5.8,4.9,Negative
+18,Male,Undergraduate,Other,3.7,Snapchat,Yes,7.5,7.0,Positive
+20,Female,High School,Other,2.9,Linkedin,No,8.3,8.4,Positive
+21,Male,High School,India,4.5,Linkedin,Yes,7.5,7.0,Neutral
+21,Male,High School,Other,3.8,Snapchat,Yes,7.2,6.1,Neutral
+20,Male,Undergraduate,Other,2.9,Twitter,No,8.2,7.6,Positive
+23,Male,Undergraduate,Other,5.0,Twitter,No,6.7,6.8,Neutral
+21,Male,Undergraduate,Other,6.5,Instagram,Yes,5.6,4.3,Negative
+22,Female,High School,Uk,3.6,Instagram,Yes,7.1,6.0,Neutral
+18,Male,Graduate,Other,6.9,Linkedin,Yes,5.9,4.9,Negative
+23,Female,Graduate,Other,2.3,Tiktok,No,8.3,8.8,Positive
+19,Male,Undergraduate,Other,2.6,Snapchat,No,7.8,8.8,Positive
+22,Male,Graduate,Other,6.2,Instagram,Yes,4.8,5.9,Negative
+24,Female,Graduate,Australia,3.8,Instagram,No,7.3,6.5,Neutral
+20,Female,Graduate,Other,7.5,Instagram,Yes,4.7,4.6,Negative
+20,Male,Graduate,India,3.8,Instagram,No,8.2,7.8,Positive
+21,Female,Undergraduate,Other,8.4,Tiktok,No,5.3,5.9,Negative
+24,Female,Undergraduate,Other,5.9,Twitter,Yes,4.9,4.1,Negative
+22,Male,High School,Australia,6.0,Youtube,Yes,6.8,6.9,Neutral
+23,Male,Undergraduate,Other,3.5,Tiktok,Yes,8.5,7.3,Positive
+21,Male,Undergraduate,Other,3.1,Linkedin,No,8.5,8.5,Positive
+19,Female,Undergraduate,Canada,4.5,Instagram,Yes,6.1,6.6,Neutral
+21,Female,Graduate,Other,5.6,Instagram,Yes,5.4,5.1,Negative
+21,Female,Undergraduate,Other,3.6,Facebook,No,7.2,9.0,Positive
+18,Male,Undergraduate,Uk,7.3,Linkedin,No,5.3,4.0,Negative
+21,Female,High School,Other,8.3,Youtube,Yes,5.1,4.2,Negative
+20,Female,High School,India,5.1,Linkedin,No,6.3,6.1,Neutral
+24,Female,Undergraduate,India,3.4,Youtube,No,8.0,7.5,Positive
+22,Female,High School,Other,8.0,Instagram,Yes,4.9,4.0,Negative
+18,Male,High School,Other,3.7,Linkedin,Yes,6.9,6.9,Neutral
+18,Female,Graduate,Other,3.3,Instagram,No,8.3,8.5,Positive
+21,Male,High School,Other,5.3,Twitter,Yes,7.3,6.7,Neutral
+23,Female,High School,Usa,3.8,Instagram,No,7.4,7.1,Positive
+24,Male,High School,Other,3.7,Instagram,No,7.4,8.7,Positive
+22,Female,High School,Other,1.9,Twitter,No,9.0,8.6,Positive
+21,Female,Undergraduate,Germany,4.4,Facebook,Yes,6.5,6.5,Neutral
+18,Female,Graduate,Uk,4.0,Linkedin,No,6.9,6.1,Neutral
+20,Male,Undergraduate,Other,5.6,Youtube,Yes,5.3,5.4,Negative
+22,Female,High School,Other,3.2,Youtube,No,8.3,7.5,Positive
+21,Female,Undergraduate,Uk,6.1,Snapchat,Yes,4.5,4.1,Negative
+18,Female,Graduate,Australia,5.3,Tiktok,Yes,7.1,6.4,Neutral
+18,Female,Undergraduate,Other,5.6,Linkedin,Yes,5.9,5.2,Negative
+24,Male,Undergraduate,Other,6.3,Tiktok,Yes,5.5,5.6,Negative
+23,Female,High School,Other,5.8,Snapchat,No,6.9,6.1,Neutral
+23,Male,Undergraduate,Canada,2.8,Twitter,Yes,7.7,8.1,Positive
+18,Female,Undergraduate,Other,6.5,Youtube,No,5.6,4.3,Negative
+23,Female,Undergraduate,Australia,4.6,Snapchat,Yes,6.9,6.6,Neutral
+18,Female,Undergraduate,Usa,7.0,Tiktok,No,4.9,5.4,Negative
+18,Male,Undergraduate,Other,1.8,Twitter,No,8.0,8.0,Positive
+18,Male,High School,Other,3.7,Instagram,No,6.3,6.5,Neutral
+18,Male,Graduate,Other,7.9,Tiktok,Yes,5.9,4.7,Negative
+22,Male,Undergraduate,India,4.6,Snapchat,Yes,6.6,6.9,Neutral
+20,Female,Undergraduate,Other,8.2,Twitter,Yes,5.8,4.6,Negative
+21,Female,Undergraduate,Other,8.4,Tiktok,No,5.9,5.0,Negative
+22,Female,Undergraduate,Other,3.7,Tiktok,Yes,7.1,6.7,Neutral
+23,Female,Graduate,Other,7.3,Tiktok,Yes,5.5,5.7,Negative
+24,Female,Undergraduate,Other,2.9,Twitter,Yes,7.7,8.1,Positive
+18,Male,Undergraduate,Other,1.8,Twitter,No,8.9,8.6,Positive
+23,Female,Undergraduate,Other,6.3,Snapchat,Yes,5.7,5.9,Negative
+19,Male,Undergraduate,Other,3.4,Youtube,No,8.6,7.6,Positive
+24,Male,High School,Other,5.7,Facebook,Yes,6.8,6.6,Neutral
+24,Female,Graduate,Other,3.8,Facebook,No,7.4,6.3,Neutral
+21,Male,High School,Other,3.6,Tiktok,No,7.4,7.8,Positive
+18,Female,Graduate,Other,6.5,Facebook,No,4.7,4.8,Negative
+24,Female,Undergraduate,Other,7.8,Youtube,Yes,5.4,5.6,Negative
+22,Male,Graduate,Usa,3.7,Tiktok,No,7.1,7.5,Positive
+18,Male,High School,Other,3.7,Linkedin,Yes,6.7,6.2,Neutral
+19,Male,Undergraduate,India,5.7,Facebook,Yes,7.2,6.2,Neutral
+18,Female,Undergraduate,Usa,3.3,Facebook,No,8.0,8.8,Positive
+21,Female,Undergraduate,Other,3.3,Facebook,No,8.2,8.6,Positive
+20,Male,Undergraduate,Other,1.8,Snapchat,No,8.5,7.5,Positive
+23,Female,Graduate,Canada,5.4,Snapchat,Yes,7.1,6.5,Neutral
+20,Female,High School,Other,5.9,Youtube,Yes,4.9,5.1,Negative
+20,Male,High School,Australia,3.3,Linkedin,No,8.8,7.9,Positive
+24,Male,Undergraduate,Other,7.2,Snapchat,Yes,4.7,5.4,Negative
+18,Male,Graduate,Other,1.6,Snapchat,No,8.1,8.6,Positive
+24,Female,High School,Other,3.4,Youtube,No,8.2,8.2,Positive
+22,Female,Undergraduate,Other,2.6,Twitter,No,7.5,8.5,Positive
+20,Female,Undergraduate,Usa,5.1,Twitter,Yes,6.5,6.9,Neutral
+23,Female,Undergraduate,Other,5.8,Instagram,No,6.2,6.2,Neutral
+19,Male,Undergraduate,Australia,4.3,Instagram,Yes,6.7,6.3,Neutral
+20,Female,Undergraduate,Other,2.5,Tiktok,Yes,7.7,8.5,Positive
+22,Female,Graduate,Other,5.8,Youtube,Yes,6.0,4.7,Negative
+20,Male,High School,Other,2.5,Linkedin,No,7.4,8.2,Positive
+19,Female,Graduate,Australia,6.4,Tiktok,Yes,5.5,4.4,Negative
+20,Male,Undergraduate,Other,7.8,Twitter,Yes,5.2,5.2,Negative
+20,Male,Graduate,Usa,6.5,Twitter,Yes,4.5,4.2,Negative
+22,Female,Graduate,India,3.0,Youtube,Yes,8.9,7.1,Positive
+24,Female,Undergraduate,Other,1.5,Facebook,Yes,7.2,7.6,Positive
+19,Female,Undergraduate,Other,8.1,Tiktok,Yes,5.6,5.5,Negative
+21,Female,High School,Other,2.6,Snapchat,Yes,7.4,7.4,Positive
+18,Male,High School,Other,2.7,Snapchat,No,8.5,7.6,Positive
+23,Female,Undergraduate,Other,2.4,Snapchat,Yes,7.6,7.6,Positive
+23,Female,High School,Other,6.6,Tiktok,Yes,6.0,5.0,Negative
+22,Male,Undergraduate,Usa,3.8,Youtube,No,7.9,7.3,Positive
+21,Female,Graduate,Usa,5.8,Linkedin,No,7.0,6.4,Neutral
+20,Male,Undergraduate,Other,8.2,Linkedin,Yes,6.0,5.7,Negative
+22,Male,High School,Other,4.5,Facebook,Yes,6.0,6.3,Neutral
+18,Female,Graduate,Other,5.6,Twitter,Yes,4.8,5.9,Negative
+20,Male,High School,Other,3.5,Tiktok,No,7.9,7.8,Positive
+23,Female,Graduate,Other,2.9,Youtube,Yes,7.3,8.5,Positive
+19,Male,Undergraduate,Usa,6.6,Tiktok,Yes,5.9,5.0,Negative
+24,Male,Undergraduate,India,8.0,Twitter,Yes,5.1,5.3,Negative
+18,Male,Undergraduate,Other,7.3,Linkedin,Yes,5.1,4.1,Negative
+19,Female,High School,Other,2.5,Twitter,No,7.3,8.3,Positive
+19,Male,Graduate,Canada,2.6,Tiktok,No,8.4,8.2,Positive
+24,Male,Graduate,India,2.3,Twitter,No,8.3,8.9,Positive
+21,Male,Undergraduate,Other,5.3,Twitter,Yes,7.3,6.1,Neutral
+19,Female,High School,Other,7.7,Snapchat,Yes,5.7,5.3,Negative
+19,Female,High School,Other,4.6,Snapchat,No,6.2,6.2,Neutral
+21,Male,Graduate,Other,5.9,Youtube,No,7.1,6.4,Neutral
+18,Male,High School,Other,7.5,Linkedin,Yes,5.0,5.4,Negative
+18,Male,Graduate,Canada,6.3,Linkedin,Yes,6.0,6.0,Negative
+19,Male,Graduate,Other,5.3,Youtube,No,7.0,6.7,Neutral
+23,Female,Undergraduate,Other,1.6,Tiktok,Yes,8.7,8.9,Positive
+20,Male,High School,Other,6.5,Linkedin,Yes,4.5,4.7,Negative
+20,Female,Undergraduate,Other,8.2,Twitter,Yes,5.0,5.9,Negative
+23,Male,High School,Other,6.1,Linkedin,Yes,5.9,4.8,Negative
+22,Male,Undergraduate,Other,5.7,Linkedin,No,7.3,6.9,Neutral
+19,Female,Undergraduate,Other,5.1,Twitter,Yes,7.1,6.6,Neutral
+24,Male,Graduate,Other,3.8,Twitter,Yes,6.3,6.2,Neutral
+20,Male,Graduate,India,5.7,Youtube,Yes,5.1,4.2,Negative
+20,Female,Graduate,Uk,6.6,Facebook,Yes,5.3,4.6,Negative
+20,Male,Undergraduate,Usa,8.3,Instagram,Yes,5.1,5.8,Negative
+20,Male,Graduate,Other,7.1,Instagram,Yes,6.0,4.5,Negative
+18,Male,Graduate,Other,3.0,Facebook,No,8.4,7.9,Positive
+22,Male,Graduate,Other,8.5,Instagram,No,6.0,5.3,Negative
+24,Female,Graduate,Other,3.5,Twitter,No,7.2,7.3,Positive
+18,Female,Undergraduate,Usa,3.8,Twitter,No,8.4,7.2,Positive
+19,Male,Undergraduate,Other,2.0,Instagram,No,7.1,8.2,Positive
+18,Female,Graduate,Other,4.2,Twitter,Yes,6.9,6.8,Neutral
+21,Female,High School,Other,4.5,Youtube,No,6.1,6.3,Neutral
+24,Female,Undergraduate,Other,4.2,Youtube,No,7.3,6.1,Neutral
+24,Female,High School,Other,5.6,Facebook,Yes,5.5,4.1,Negative
+21,Female,Undergraduate,India,3.1,Facebook,Yes,7.2,8.5,Positive
+19,Female,Undergraduate,Other,5.9,Instagram,No,5.5,4.0,Negative
+22,Female,High School,India,7.5,Youtube,Yes,5.5,4.7,Negative
+20,Male,Graduate,Other,3.8,Snapchat,No,6.7,6.2,Neutral
+21,Female,High School,Other,3.3,Linkedin,No,8.9,7.9,Positive
+24,Male,Graduate,Other,4.1,Facebook,No,6.1,6.0,Neutral
+19,Female,Undergraduate,Other,6.8,Youtube,Yes,5.6,5.0,Negative
+23,Male,High School,Other,3.5,Snapchat,No,7.0,6.0,Neutral
+19,Male,High School,Canada,3.4,Youtube,Yes,8.5,8.0,Positive
+19,Male,High School,Other,5.8,Linkedin,Yes,6.3,6.4,Neutral
+19,Female,High School,India,6.0,Tiktok,Yes,6.8,6.5,Neutral
+23,Female,High School,Other,3.0,Tiktok,No,8.6,7.7,Positive
+19,Male,Undergraduate,Usa,5.0,Twitter,No,7.5,6.6,Neutral
+24,Female,Graduate,India,5.5,Twitter,Yes,4.6,5.1,Negative
+20,Female,Undergraduate,India,5.3,Tiktok,Yes,6.0,6.5,Neutral
+21,Male,Undergraduate,Canada,5.6,Facebook,No,6.0,6.3,Neutral
+19,Female,Undergraduate,India,5.8,Facebook,Yes,7.4,6.5,Neutral
+18,Male,Undergraduate,Other,2.2,Twitter,No,8.3,7.4,Positive
+24,Male,Graduate,Other,1.7,Linkedin,No,8.4,7.6,Positive
+21,Male,High School,India,3.0,Instagram,No,7.2,7.2,Positive
+18,Female,Graduate,Other,4.7,Tiktok,No,6.6,7.0,Neutral
+23,Male,Graduate,Other,6.2,Youtube,No,5.9,5.6,Negative
+18,Male,Graduate,Other,6.2,Tiktok,Yes,5.9,4.9,Negative
+20,Female,Graduate,Other,1.9,Instagram,No,7.8,7.8,Positive
+23,Male,High School,Uk,2.6,Linkedin,No,8.8,8.1,Positive
+18,Male,High School,Other,5.9,Facebook,No,6.1,6.2,Neutral
+20,Male,Undergraduate,Other,3.9,Linkedin,No,6.9,6.6,Neutral
+22,Female,High School,India,7.1,Instagram,No,5.1,4.1,Negative
+19,Male,Undergraduate,Usa,3.9,Twitter,Yes,6.1,6.0,Neutral
+20,Male,Undergraduate,Other,8.0,Tiktok,No,4.9,4.8,Negative
+24,Male,Graduate,Other,5.9,Snapchat,No,6.1,6.1,Neutral
+24,Female,High School,Australia,8.4,Facebook,Yes,5.9,5.5,Negative
+21,Female,Graduate,Other,7.5,Youtube,Yes,4.7,6.0,Negative
+20,Female,Graduate,Australia,7.5,Snapchat,Yes,5.2,4.8,Negative
+19,Male,High School,India,5.3,Snapchat,Yes,7.0,6.8,Neutral
+18,Male,Undergraduate,Canada,6.2,Twitter,No,4.7,4.2,Negative
+19,Male,High School,Other,5.2,Facebook,Yes,6.5,6.1,Neutral
+21,Male,Undergraduate,Other,5.5,Facebook,Yes,5.7,6.0,Negative
+20,Male,Undergraduate,Canada,7.9,Instagram,Yes,4.7,5.2,Negative
+23,Male,Graduate,Other,7.7,Snapchat,Yes,5.3,4.5,Negative
+20,Male,High School,Other,3.9,Youtube,Yes,6.7,6.0,Neutral
+21,Female,High School,Other,3.9,Linkedin,Yes,6.9,6.1,Neutral
+21,Female,High School,Canada,5.9,Youtube,Yes,6.0,5.1,Negative
+18,Male,High School,Other,3.8,Facebook,No,8.4,8.3,Positive
+19,Male,Undergraduate,Other,7.4,Tiktok,Yes,5.5,4.1,Negative
+20,Female,Undergraduate,Other,7.2,Linkedin,Yes,5.9,4.2,Negative
+19,Male,Undergraduate,Other,6.1,Tiktok,Yes,4.6,4.9,Negative
+22,Male,High School,India,3.9,Facebook,No,8.6,8.3,Positive
+20,Female,Undergraduate,Australia,5.6,Linkedin,Yes,4.9,5.9,Negative
+22,Female,High School,Other,6.3,Snapchat,Yes,5.1,5.7,Negative
+22,Female,Graduate,Other,2.3,Facebook,No,9.0,7.1,Positive
+19,Male,Undergraduate,India,6.4,Youtube,Yes,5.9,5.9,Negative
+19,Female,High School,Usa,5.2,Youtube,No,7.0,6.7,Neutral
+21,Female,Graduate,Germany,7.1,Linkedin,Yes,5.5,4.4,Negative
+23,Female,Undergraduate,India,6.1,Instagram,Yes,4.6,5.2,Negative
+20,Male,High School,Other,7.9,Twitter,Yes,5.4,5.3,Negative
+19,Female,High School,Canada,7.4,Twitter,Yes,4.6,5.8,Negative
+20,Female,Graduate,Uk,7.1,Tiktok,Yes,5.9,4.2,Negative
+24,Male,Undergraduate,Other,5.2,Youtube,Yes,6.5,6.0,Neutral
+21,Male,Graduate,Other,5.8,Twitter,No,5.4,4.9,Negative
+21,Female,High School,Other,5.8,Youtube,Yes,4.9,4.1,Negative
+19,Female,Undergraduate,Other,2.2,Twitter,No,7.6,8.9,Positive
+24,Male,Graduate,Germany,6.9,Snapchat,Yes,5.3,4.3,Negative
+22,Female,High School,Other,6.9,Snapchat,Yes,4.6,4.3,Negative
+20,Female,Undergraduate,Other,6.3,Facebook,Yes,5.9,5.3,Negative
+24,Female,High School,Other,4.4,Twitter,No,6.2,6.2,Neutral
+23,Male,Undergraduate,Germany,3.2,Tiktok,No,8.9,8.0,Positive
+21,Female,High School,Uk,7.6,Facebook,No,5.9,4.7,Negative
+22,Female,Graduate,Other,3.5,Instagram,Yes,8.7,8.0,Positive
+24,Male,High School,Australia,4.6,Snapchat,Yes,6.4,6.8,Neutral
+21,Female,Undergraduate,Other,6.1,Twitter,Yes,4.5,5.3,Negative
+22,Male,Undergraduate,Other,3.3,Tiktok,No,8.2,7.4,Positive
+24,Male,High School,Other,5.2,Linkedin,Yes,6.9,6.9,Neutral
+20,Female,Graduate,Uk,5.9,Linkedin,Yes,5.5,4.3,Negative
+23,Female,Undergraduate,Other,6.1,Twitter,Yes,5.1,4.9,Negative
+21,Male,Graduate,Other,3.9,Tiktok,No,7.7,7.5,Positive
+20,Male,Undergraduate,Other,7.2,Facebook,Yes,4.6,4.4,Negative
+22,Female,Undergraduate,Other,7.9,Linkedin,No,5.6,5.3,Negative
+18,Female,Undergraduate,Other,7.5,Tiktok,Yes,5.8,4.6,Negative
+24,Female,Undergraduate,Usa,6.4,Twitter,Yes,6.0,5.2,Negative
+21,Male,Undergraduate,India,7.6,Facebook,Yes,5.8,4.8,Negative
+18,Female,High School,Other,5.8,Twitter,Yes,5.0,5.6,Negative
+23,Female,Graduate,Canada,2.8,Twitter,No,7.4,8.4,Positive
+20,Male,Undergraduate,Uk,6.3,Facebook,No,4.7,4.3,Negative
+23,Female,Undergraduate,Canada,4.3,Snapchat,Yes,7.4,6.1,Neutral
+20,Female,High School,Germany,8.2,Snapchat,Yes,4.8,4.0,Negative
+18,Male,Graduate,Other,6.9,Twitter,Yes,5.9,4.1,Negative
+22,Male,Undergraduate,Other,5.7,Facebook,Yes,4.6,4.8,Negative
+24,Female,High School,Other,5.9,Tiktok,No,5.8,5.6,Negative
+22,Female,High School,Other,1.9,Snapchat,No,8.4,8.1,Positive
+23,Male,High School,Other,7.7,Snapchat,Yes,5.1,5.7,Negative
+24,Male,Undergraduate,Other,3.2,Twitter,No,7.8,8.4,Positive
+24,Female,Graduate,Other,1.7,Tiktok,No,8.7,8.0,Positive
+21,Male,Graduate,India,7.8,Tiktok,Yes,5.0,4.5,Negative
+21,Male,High School,Germany,1.9,Instagram,Yes,8.7,8.1,Positive
+19,Male,Graduate,Usa,7.5,Tiktok,Yes,4.9,4.2,Negative
+21,Male,Undergraduate,Usa,7.1,Youtube,Yes,5.9,4.7,Negative
+20,Female,High School,Canada,4.3,Facebook,No,6.4,6.2,Neutral
+23,Male,Undergraduate,Other,8.2,Twitter,No,5.7,4.9,Negative
+21,Female,Undergraduate,Other,8.3,Tiktok,No,4.6,4.8,Negative
+18,Female,High School,Other,8.1,Facebook,No,4.7,5.6,Negative
+19,Male,High School,Other,4.8,Tiktok,Yes,7.0,6.1,Neutral
+20,Female,Graduate,Other,2.7,Youtube,No,7.8,7.5,Positive
+18,Male,Graduate,Uk,7.5,Linkedin,Yes,5.4,4.2,Negative
+24,Male,High School,Other,3.8,Linkedin,No,7.9,8.8,Positive
+21,Female,Undergraduate,Other,5.9,Instagram,Yes,4.9,5.6,Negative
+23,Male,High School,Other,3.4,Instagram,No,8.4,7.3,Positive
+19,Male,Undergraduate,Usa,3.9,Twitter,Yes,6.6,6.9,Neutral
+19,Male,Undergraduate,Other,7.9,Tiktok,Yes,5.4,4.2,Negative
+24,Male,Graduate,Other,2.1,Instagram,Yes,7.2,7.2,Positive
+18,Male,Undergraduate,Other,6.3,Snapchat,Yes,4.5,5.2,Negative
+24,Male,Undergraduate,Other,4.4,Linkedin,Yes,7.5,6.8,Neutral
+21,Female,Undergraduate,Australia,3.7,Twitter,No,6.7,6.6,Neutral
+24,Female,High School,Usa,7.4,Youtube,Yes,5.9,4.3,Negative
+21,Female,Undergraduate,India,4.4,Linkedin,Yes,6.4,6.4,Neutral
+23,Male,Undergraduate,Other,2.5,Linkedin,No,7.1,8.8,Positive
+19,Female,High School,Germany,6.5,Facebook,No,5.9,5.3,Negative
+21,Female,High School,Other,3.7,Twitter,No,8.2,7.3,Positive
+22,Female,Graduate,Australia,7.6,Tiktok,Yes,5.2,4.5,Negative
+18,Male,Graduate,India,6.8,Instagram,Yes,4.6,4.1,Negative
+23,Male,Graduate,Other,7.5,Instagram,Yes,5.7,4.5,Negative
+24,Female,High School,Other,7.1,Youtube,Yes,4.7,4.0,Negative
+24,Male,High School,Canada,6.7,Twitter,Yes,6.0,4.5,Negative
+19,Male,Undergraduate,Other,3.6,Twitter,Yes,6.9,6.8,Neutral
+21,Male,High School,Other,3.1,Snapchat,Yes,7.5,8.9,Positive
+21,Male,Graduate,Other,5.2,Tiktok,Yes,6.4,7.0,Neutral
+18,Female,Undergraduate,Other,4.7,Linkedin,No,6.2,6.4,Neutral
+19,Male,High School,Other,2.9,Youtube,No,8.0,7.4,Positive
+23,Female,Graduate,Other,3.6,Snapchat,No,8.4,8.4,Positive
+20,Female,High School,Usa,5.6,Tiktok,No,6.8,6.5,Neutral
+22,Male,Graduate,Other,5.2,Facebook,Yes,7.2,6.0,Neutral
+24,Female,Undergraduate,Canada,1.7,Youtube,No,7.1,7.5,Positive
+19,Male,Graduate,Other,3.7,Youtube,No,7.0,6.7,Neutral
+22,Male,Undergraduate,Australia,1.5,Instagram,No,8.7,8.6,Positive
+21,Male,Graduate,India,4.4,Instagram,No,7.3,6.1,Neutral
+21,Male,Undergraduate,Other,7.4,Instagram,Yes,4.8,4.8,Negative
+22,Female,High School,Other,4.0,Facebook,Yes,6.0,6.2,Neutral
+20,Male,Graduate,Other,2.0,Twitter,No,7.7,7.7,Positive
+20,Male,High School,Other,5.7,Linkedin,Yes,5.5,6.0,Negative
+18,Male,Undergraduate,Other,4.5,Linkedin,No,6.1,6.4,Neutral
+24,Male,High School,Canada,3.2,Tiktok,No,7.5,8.0,Positive
+20,Female,High School,Other,6.7,Twitter,Yes,5.1,5.7,Negative
+21,Male,Undergraduate,Other,8.3,Snapchat,Yes,4.7,5.0,Negative
+18,Female,Undergraduate,Other,3.2,Snapchat,No,7.8,8.5,Positive
+19,Female,High School,Other,5.9,Tiktok,No,6.3,6.8,Neutral
+21,Male,Undergraduate,Other,5.2,Youtube,Yes,6.6,6.3,Neutral
+22,Male,Undergraduate,Other,3.5,Linkedin,No,8.1,7.2,Positive
+22,Male,High School,Usa,8.0,Youtube,Yes,5.2,4.7,Negative
+21,Female,Graduate,Other,7.3,Tiktok,Yes,5.8,5.6,Negative
+21,Male,Graduate,Other,6.3,Youtube,Yes,5.9,4.5,Negative
+21,Male,Graduate,Other,8.4,Snapchat,Yes,4.7,5.4,Negative
+19,Male,High School,Usa,2.4,Linkedin,No,7.2,8.6,Positive
+23,Female,Graduate,Other,6.4,Instagram,Yes,5.4,5.4,Negative
+24,Female,High School,Other,4.8,Linkedin,Yes,6.7,6.4,Neutral
+23,Female,High School,Other,7.7,Snapchat,Yes,5.3,5.3,Negative
+21,Male,Undergraduate,Other,6.7,Facebook,Yes,4.6,4.5,Negative
+20,Female,High School,Other,2.9,Facebook,No,8.4,8.4,Positive
+19,Female,High School,Other,8.3,Linkedin,Yes,5.0,4.5,Negative
+18,Male,Undergraduate,Other,2.5,Linkedin,No,8.7,8.6,Positive
+18,Female,Graduate,Other,6.2,Facebook,Yes,5.1,5.2,Negative
+24,Male,Graduate,Other,2.8,Snapchat,No,8.5,7.6,Positive
+18,Female,High School,Other,4.8,Linkedin,Yes,6.8,6.3,Neutral
+20,Male,High School,India,7.6,Instagram,Yes,5.4,4.1,Negative
+19,Female,Undergraduate,Other,4.5,Facebook,No,6.2,6.6,Neutral
+21,Male,High School,Other,2.6,Tiktok,No,7.4,8.9,Positive
+22,Female,Undergraduate,Other,2.3,Youtube,No,8.8,9.0,Positive
+20,Male,Undergraduate,Other,2.8,Twitter,No,8.2,7.3,Positive
+19,Male,Graduate,Other,7.0,Instagram,Yes,4.7,5.5,Negative
+23,Female,Undergraduate,Other,5.6,Youtube,No,6.6,6.5,Neutral
+21,Male,High School,Uk,3.5,Instagram,No,8.5,8.4,Positive
+18,Female,High School,Usa,5.9,Twitter,No,4.5,5.8,Negative
+19,Male,Graduate,Other,2.4,Linkedin,No,8.4,7.6,Positive
+20,Female,Graduate,Other,6.4,Facebook,No,5.5,4.3,Negative
+21,Female,Graduate,Other,2.7,Twitter,No,7.5,7.9,Positive
+24,Male,High School,India,8.2,Instagram,Yes,4.8,4.5,Negative
+22,Male,Undergraduate,Other,1.9,Instagram,No,7.2,8.2,Positive
+21,Male,High School,Other,5.4,Instagram,Yes,6.6,6.5,Neutral
+21,Female,Undergraduate,Usa,6.1,Snapchat,Yes,5.3,6.0,Negative
+23,Female,Graduate,Other,7.4,Instagram,No,5.3,5.5,Negative
+24,Male,Undergraduate,Germany,7.1,Linkedin,Yes,5.8,4.2,Negative
+21,Male,Undergraduate,Australia,5.7,Instagram,Yes,7.5,6.6,Neutral
+20,Female,High School,Other,1.8,Twitter,No,7.2,7.5,Positive
+22,Female,Undergraduate,Other,7.9,Youtube,Yes,5.1,4.9,Negative
+24,Male,Graduate,Other,8.1,Twitter,Yes,6.0,4.8,Negative
+24,Female,High School,Other,3.6,Instagram,No,6.9,6.5,Neutral
+21,Male,Graduate,India,7.8,Facebook,Yes,5.5,5.7,Negative
+22,Female,Undergraduate,Other,7.0,Instagram,Yes,5.9,4.0,Negative
+22,Female,Graduate,Canada,7.7,Tiktok,Yes,5.8,4.2,Negative
+24,Female,Graduate,Other,5.7,Snapchat,Yes,6.9,6.4,Neutral
+19,Female,Undergraduate,Other,4.9,Linkedin,Yes,6.6,6.5,Neutral
+24,Female,High School,Usa,7.6,Instagram,No,5.3,4.9,Negative
+19,Female,High School,India,8.5,Snapchat,Yes,5.8,4.8,Negative
+22,Female,High School,India,6.6,Tiktok,No,5.3,5.0,Negative
+20,Female,Graduate,Other,7.5,Snapchat,No,5.9,4.6,Negative
+24,Female,High School,Other,7.5,Youtube,Yes,4.8,5.4,Negative
+23,Male,Graduate,Other,8.2,Facebook,Yes,5.7,4.0,Negative
+20,Female,Graduate,Uk,5.3,Youtube,No,7.1,6.6,Neutral
+22,Female,Undergraduate,Other,4.9,Linkedin,Yes,7.0,6.7,Neutral
+21,Female,High School,Usa,5.8,Instagram,Yes,5.8,5.1,Negative
+23,Male,Graduate,Other,6.4,Linkedin,Yes,5.4,4.3,Negative
+18,Female,Graduate,Other,3.8,Snapchat,Yes,6.2,6.8,Neutral
+22,Female,Graduate,Usa,3.8,Facebook,Yes,6.9,6.5,Neutral
+18,Male,Graduate,Australia,4.0,Twitter,Yes,7.4,6.5,Neutral
+21,Male,Undergraduate,Other,8.0,Linkedin,Yes,5.5,5.6,Negative
+23,Female,Undergraduate,Other,8.3,Snapchat,Yes,5.6,5.8,Negative
+19,Male,High School,Usa,5.8,Linkedin,Yes,5.3,5.0,Negative
+23,Male,Graduate,Other,6.2,Snapchat,Yes,5.3,5.0,Negative
+18,Male,Undergraduate,Other,2.3,Snapchat,No,7.5,8.2,Positive
+19,Female,High School,Other,6.2,Youtube,Yes,5.8,4.3,Negative
+20,Female,High School,Other,7.0,Instagram,No,4.5,5.9,Negative
+24,Male,High School,Other,3.8,Linkedin,No,7.2,8.9,Positive
+18,Female,High School,Other,3.3,Tiktok,No,8.6,8.7,Positive
+19,Female,High School,Usa,1.5,Instagram,No,8.2,8.2,Positive
+18,Male,Graduate,Other,6.7,Youtube,Yes,5.8,4.5,Negative
+23,Male,Graduate,India,2.9,Youtube,No,7.7,7.6,Positive
+24,Female,Undergraduate,Other,3.2,Youtube,Yes,7.7,7.9,Positive
+21,Female,Graduate,Other,6.0,Twitter,Yes,5.9,4.1,Negative
+21,Female,Undergraduate,Other,3.2,Youtube,No,7.6,7.6,Positive
+22,Male,Graduate,Other,2.3,Snapchat,Yes,8.1,7.3,Positive
+22,Male,Undergraduate,Other,8.1,Youtube,Yes,5.6,5.4,Negative
+21,Male,Graduate,Other,3.5,Twitter,No,7.5,8.9,Positive
+21,Male,Graduate,Usa,5.8,Tiktok,Yes,5.5,5.4,Negative
+24,Female,Graduate,Other,2.9,Twitter,No,8.0,7.0,Positive
+22,Male,Undergraduate,Other,6.0,Youtube,Yes,6.7,6.4,Neutral
+19,Male,Graduate,Usa,5.8,Youtube,Yes,5.3,5.8,Negative
+19,Male,Graduate,Other,4.9,Facebook,No,6.0,6.3,Neutral
+20,Male,High School,Other,5.6,Tiktok,Yes,6.8,6.8,Neutral
+18,Male,High School,Other,5.6,Youtube,Yes,4.5,5.7,Negative
+19,Male,Undergraduate,Other,7.5,Tiktok,Yes,4.7,4.1,Negative
+20,Female,High School,Other,8.2,Instagram,Yes,5.8,4.9,Negative
+18,Female,High School,Other,7.4,Youtube,Yes,5.8,4.7,Negative
+18,Female,High School,Australia,6.3,Linkedin,Yes,5.9,5.4,Negative
+23,Female,High School,Other,2.1,Linkedin,No,8.1,8.8,Positive
+19,Male,High School,Australia,5.7,Youtube,Yes,6.0,5.8,Negative
+21,Male,High School,Canada,7.1,Tiktok,Yes,4.5,4.5,Negative
+23,Male,Graduate,Other,5.6,Snapchat,Yes,5.8,4.0,Negative
+23,Female,High School,Other,7.5,Instagram,Yes,5.9,5.2,Negative
+24,Female,Graduate,India,3.0,Snapchat,Yes,7.1,7.2,Positive
+21,Female,High School,Germany,3.7,Youtube,No,8.7,8.6,Positive
+21,Male,High School,Other,3.6,Tiktok,Yes,8.5,7.1,Positive
+19,Female,High School,Other,5.4,Youtube,No,6.4,6.6,Neutral
+23,Male,Undergraduate,Other,2.0,Facebook,No,7.7,7.9,Positive
+22,Female,Undergraduate,Other,5.8,Tiktok,Yes,5.7,4.1,Negative
+21,Female,Graduate,Other,4.5,Instagram,Yes,6.4,6.7,Neutral
+24,Male,Graduate,Other,6.3,Snapchat,No,5.3,4.3,Negative
+23,Female,Undergraduate,Germany,7.9,Instagram,Yes,5.6,5.1,Negative
+24,Female,High School,Other,6.0,Tiktok,Yes,4.9,5.4,Negative
+19,Male,Graduate,Other,5.0,Youtube,Yes,6.2,6.4,Neutral
+18,Female,Graduate,Uk,6.7,Facebook,Yes,5.8,4.6,Negative
+23,Male,High School,India,7.2,Twitter,Yes,5.3,6.0,Negative
+21,Female,Graduate,India,3.8,Linkedin,No,7.2,7.5,Positive
+22,Female,High School,Other,4.6,Youtube,Yes,6.4,6.0,Neutral
+22,Male,Graduate,Other,5.7,Snapchat,No,6.6,6.4,Neutral
+22,Female,Undergraduate,Other,6.3,Youtube,Yes,5.6,5.0,Negative
+19,Male,Graduate,Other,7.9,Linkedin,Yes,5.8,4.1,Negative
+23,Female,Graduate,Other,5.0,Snapchat,No,6.1,6.6,Neutral
+21,Female,Graduate,Other,3.5,Tiktok,Yes,7.5,9.0,Positive
+22,Female,Graduate,Other,5.2,Linkedin,Yes,7.2,6.3,Neutral
+19,Female,Graduate,Other,2.7,Youtube,No,8.6,7.5,Positive
+23,Female,Undergraduate,Other,6.5,Twitter,Yes,5.6,4.6,Negative
+23,Male,Undergraduate,Other,4.1,Tiktok,Yes,7.4,6.9,Neutral
+23,Male,Graduate,Other,2.4,Linkedin,No,7.1,7.1,Positive
+22,Male,High School,India,5.1,Twitter,Yes,6.3,6.9,Neutral
+18,Male,Undergraduate,Other,5.9,Twitter,Yes,6.0,6.5,Neutral
+19,Female,Undergraduate,Germany,5.7,Tiktok,Yes,5.2,4.1,Negative
+24,Female,Undergraduate,Other,8.2,Twitter,Yes,5.0,4.7,Negative
+19,Male,Undergraduate,Other,6.9,Tiktok,No,5.0,5.6,Negative
+21,Male,High School,Other,7.6,Twitter,Yes,5.0,4.1,Negative
+19,Male,Undergraduate,Uk,2.0,Snapchat,No,7.5,7.8,Positive
+18,Male,Graduate,Other,3.9,Facebook,Yes,7.3,8.5,Positive
+19,Female,High School,Other,4.5,Linkedin,Yes,6.1,6.3,Neutral
+20,Male,Graduate,Other,3.5,Tiktok,Yes,7.1,8.1,Positive
+18,Male,Graduate,Other,7.3,Twitter,Yes,5.3,5.0,Negative
+21,Female,High School,Usa,3.7,Facebook,No,7.5,8.3,Positive
+23,Male,Undergraduate,Usa,4.7,Youtube,Yes,6.9,6.2,Neutral
+18,Male,High School,Other,5.3,Youtube,Yes,6.9,6.4,Neutral
+20,Male,Graduate,Australia,7.3,Twitter,Yes,5.3,6.0,Negative
+19,Female,Graduate,India,3.8,Linkedin,No,7.4,6.9,Neutral
+22,Female,Graduate,India,8.4,Instagram,No,6.0,5.5,Negative
+19,Female,Undergraduate,Other,8.3,Twitter,No,4.7,4.6,Negative
+21,Male,Undergraduate,Other,4.0,Snapchat,No,6.6,6.9,Neutral
+23,Female,Undergraduate,India,7.6,Youtube,Yes,4.7,4.8,Negative
+23,Female,High School,Other,5.3,Facebook,Yes,7.3,6.2,Neutral
+18,Male,High School,Other,5.9,Snapchat,No,6.2,6.1,Neutral
+22,Female,Undergraduate,Other,4.1,Tiktok,No,6.4,6.9,Neutral
+22,Male,High School,Other,5.6,Tiktok,Yes,6.1,6.3,Neutral
+21,Female,High School,Other,8.4,Facebook,Yes,5.2,5.1,Negative
+20,Male,Undergraduate,Australia,5.8,Snapchat,Yes,5.8,4.9,Negative
+24,Female,Graduate,Other,8.2,Youtube,Yes,4.5,5.6,Negative
+21,Male,Graduate,Other,4.8,Twitter,Yes,6.6,7.0,Neutral
+21,Female,High School,Germany,7.6,Snapchat,Yes,4.9,5.1,Negative
+22,Female,High School,Other,3.1,Twitter,No,8.5,7.0,Positive
+18,Male,Undergraduate,Other,7.5,Instagram,No,5.4,5.5,Negative
+20,Female,Graduate,Other,3.9,Snapchat,Yes,6.3,6.2,Neutral
+20,Female,Undergraduate,Usa,7.1,Linkedin,Yes,6.0,4.1,Negative
+22,Male,Undergraduate,Other,6.3,Tiktok,Yes,5.4,6.0,Negative
+24,Female,Undergraduate,Other,6.2,Linkedin,Yes,6.0,4.8,Negative
+21,Female,Graduate,Other,4.9,Linkedin,Yes,6.8,6.3,Neutral
+18,Male,Graduate,India,3.0,Instagram,Yes,7.7,8.5,Positive
+19,Male,Undergraduate,Other,8.0,Twitter,Yes,4.8,4.9,Negative
+21,Female,Undergraduate,Other,8.2,Facebook,Yes,5.7,5.0,Negative
+18,Female,Undergraduate,Other,6.0,Tiktok,Yes,5.5,5.0,Negative
+19,Female,Undergraduate,Other,4.8,Youtube,No,6.9,6.9,Neutral
+24,Female,Graduate,Other,5.3,Instagram,No,6.4,6.8,Neutral
+22,Female,Undergraduate,Other,4.5,Instagram,Yes,6.6,6.8,Neutral
+23,Female,Undergraduate,India,1.7,Twitter,No,7.0,8.9,Positive
+18,Male,Graduate,Germany,6.1,Youtube,Yes,4.6,5.1,Negative
+18,Male,Graduate,Canada,1.9,Twitter,No,7.3,8.9,Positive
+21,Male,Undergraduate,Other,7.7,Instagram,No,5.8,5.1,Negative
+21,Female,Undergraduate,Other,6.9,Instagram,Yes,5.2,5.9,Negative
+24,Male,Graduate,Other,5.9,Twitter,Yes,5.9,4.4,Negative
+20,Male,Graduate,Australia,2.4,Youtube,No,8.7,7.2,Positive
+18,Male,High School,Other,6.5,Linkedin,Yes,5.0,5.0,Negative
+20,Male,Graduate,Other,2.6,Linkedin,Yes,8.8,8.5,Positive
+20,Male,Graduate,Other,6.9,Tiktok,Yes,5.3,5.1,Negative
+19,Female,Graduate,Germany,5.4,Snapchat,Yes,7.3,6.3,Neutral
+21,Male,Graduate,Australia,4.7,Instagram,Yes,7.4,6.6,Neutral
+21,Male,High School,Other,2.9,Facebook,Yes,8.7,8.9,Positive
+21,Male,High School,Other,1.7,Instagram,No,8.1,7.8,Positive
+23,Female,High School,Other,6.2,Tiktok,Yes,6.0,4.3,Negative
+23,Male,Graduate,Other,5.6,Tiktok,Yes,5.5,4.2,Negative
+19,Female,Graduate,Other,4.5,Tiktok,Yes,6.5,6.8,Neutral
+24,Female,Graduate,Other,8.0,Snapchat,No,5.6,6.0,Negative
+21,Male,High School,Australia,3.5,Twitter,Yes,7.4,6.7,Neutral
+22,Male,Undergraduate,Canada,4.8,Twitter,No,6.9,6.1,Neutral
+24,Female,Undergraduate,Other,2.3,Youtube,No,8.8,8.5,Positive
+22,Male,Graduate,Other,8.0,Linkedin,Yes,4.5,5.4,Negative
+22,Male,Graduate,Other,6.6,Snapchat,Yes,5.2,5.2,Negative
+22,Male,Graduate,Other,1.6,Tiktok,Yes,8.2,8.6,Positive
+22,Female,Graduate,Canada,6.8,Instagram,Yes,5.4,4.4,Negative
+19,Male,Graduate,Uk,1.8,Tiktok,No,7.6,8.3,Positive
+20,Female,Undergraduate,Other,3.9,Tiktok,No,8.8,8.5,Positive
+24,Male,High School,Other,6.7,Snapchat,No,5.4,5.4,Negative
+23,Male,Undergraduate,Other,7.8,Twitter,Yes,5.7,5.9,Negative
+20,Female,Graduate,Other,5.0,Tiktok,Yes,7.4,6.7,Neutral
+18,Female,Undergraduate,Other,7.6,Facebook,No,4.5,5.9,Negative
+21,Female,Undergraduate,Other,1.7,Instagram,No,8.7,7.4,Positive
+22,Female,High School,Other,5.8,Linkedin,No,6.7,6.5,Neutral
+21,Male,High School,India,6.4,Snapchat,No,5.5,5.9,Negative
+22,Female,Undergraduate,Other,2.5,Snapchat,No,8.0,8.6,Positive
+24,Male,Graduate,Germany,5.2,Youtube,Yes,6.5,6.4,Neutral
+23,Male,Undergraduate,Other,5.2,Tiktok,Yes,6.8,6.9,Neutral
+20,Female,Graduate,Germany,6.8,Tiktok,Yes,5.1,4.9,Negative
+22,Female,Undergraduate,Other,7.1,Linkedin,Yes,6.0,4.1,Negative
+21,Female,High School,Canada,4.7,Facebook,No,7.1,6.5,Neutral
+19,Male,Undergraduate,Canada,7.7,Facebook,Yes,5.4,4.4,Negative
+21,Female,High School,Other,2.6,Linkedin,No,8.9,8.3,Positive
+19,Female,Undergraduate,Other,6.2,Tiktok,Yes,5.0,4.8,Negative
+22,Male,Undergraduate,Australia,5.7,Snapchat,Yes,7.4,6.9,Neutral
+20,Female,Graduate,Usa,2.9,Twitter,No,7.3,7.1,Positive
+19,Female,High School,Other,4.2,Facebook,Yes,6.9,6.7,Neutral
+21,Male,Graduate,Canada,3.8,Youtube,Yes,9.0,8.5,Positive
+23,Female,Graduate,India,3.6,Instagram,No,7.6,7.9,Positive
+24,Female,Undergraduate,Other,2.1,Instagram,No,8.0,8.7,Positive
+23,Female,High School,Other,4.7,Twitter,No,7.3,6.0,Neutral
+24,Male,High School,Other,7.7,Linkedin,Yes,5.8,4.4,Negative
+23,Female,High School,Other,7.2,Facebook,No,5.6,4.6,Negative
+23,Male,Graduate,India,8.4,Twitter,No,5.6,5.7,Negative
+22,Female,Graduate,India,4.8,Instagram,No,7.0,6.3,Neutral
+21,Female,Graduate,India,2.6,Tiktok,Yes,8.7,7.5,Positive
+20,Male,Undergraduate,Other,8.1,Twitter,Yes,4.6,4.7,Negative
+19,Male,High School,Other,6.3,Tiktok,Yes,5.4,4.9,Negative
+20,Male,Graduate,Other,7.6,Linkedin,Yes,4.6,5.0,Negative
+20,Female,High School,Other,6.1,Youtube,Yes,5.1,4.1,Negative
+24,Female,Graduate,Other,3.3,Facebook,No,7.2,7.3,Positive
+23,Female,Undergraduate,Other,6.9,Tiktok,Yes,5.9,4.6,Negative
+20,Male,High School,Other,2.9,Youtube,No,7.6,7.6,Positive
+24,Male,High School,Other,5.6,Tiktok,Yes,5.6,5.3,Negative
+19,Male,High School,Other,4.3,Youtube,Yes,6.4,6.4,Neutral
+21,Male,High School,Other,6.8,Twitter,Yes,4.6,4.0,Negative
+23,Female,Undergraduate,Other,5.4,Instagram,No,6.6,6.3,Neutral
+19,Male,Graduate,Other,8.1,Youtube,No,4.5,5.8,Negative
+22,Female,Undergraduate,Other,7.3,Tiktok,Yes,4.8,5.7,Negative
+24,Male,Graduate,Other,3.7,Linkedin,No,8.5,8.0,Positive
+18,Male,High School,India,3.7,Linkedin,Yes,8.6,7.4,Positive
+24,Male,Undergraduate,Canada,6.3,Facebook,Yes,5.6,4.5,Negative
+22,Male,High School,Other,5.6,Instagram,Yes,5.8,5.2,Negative
+24,Female,High School,Other,3.7,Youtube,Yes,7.4,6.7,Neutral
+21,Male,Graduate,Germany,7.2,Linkedin,Yes,5.1,4.3,Negative
+18,Male,Undergraduate,Other,7.0,Youtube,No,5.2,4.9,Negative
+24,Female,Undergraduate,Germany,5.5,Twitter,Yes,4.6,4.8,Negative
+19,Female,High School,Other,5.4,Facebook,No,6.7,6.6,Neutral
+18,Male,Undergraduate,Other,2.3,Tiktok,No,8.1,7.1,Positive
+18,Male,High School,Other,5.9,Facebook,No,5.1,4.1,Negative
+19,Male,High School,Other,5.3,Facebook,Yes,6.8,6.4,Neutral
+20,Male,Graduate,Other,2.0,Linkedin,No,8.2,7.7,Positive
+24,Male,Undergraduate,Other,1.6,Snapchat,No,8.9,7.4,Positive
+21,Female,High School,Australia,5.7,Linkedin,Yes,6.8,6.6,Neutral
+23,Female,High School,Germany,6.6,Instagram,No,4.6,6.0,Negative
+22,Male,High School,Other,6.6,Linkedin,Yes,4.8,4.7,Negative
+20,Female,Undergraduate,Other,6.9,Instagram,Yes,4.5,4.4,Negative
+18,Male,High School,Other,3.7,Linkedin,Yes,7.9,8.2,Positive
+23,Male,Undergraduate,Usa,2.3,Linkedin,No,7.5,7.4,Positive
+24,Female,Undergraduate,Other,6.7,Snapchat,No,4.9,4.2,Negative
+20,Female,Graduate,Other,6.3,Linkedin,Yes,5.7,5.3,Negative
+21,Female,Undergraduate,India,4.2,Tiktok,No,6.1,6.5,Neutral
+21,Female,High School,Other,2.3,Twitter,Yes,7.0,8.4,Positive
+23,Female,Undergraduate,Australia,2.2,Instagram,No,8.6,7.7,Positive
+23,Male,Graduate,Other,3.6,Tiktok,No,8.6,7.9,Positive
+19,Male,Graduate,Other,3.3,Instagram,No,8.2,7.3,Positive
+19,Male,High School,Other,6.5,Tiktok,Yes,5.0,4.2,Negative
+18,Male,Undergraduate,Other,7.4,Twitter,Yes,4.9,4.3,Negative
+23,Female,Graduate,Other,4.7,Twitter,No,7.3,6.3,Neutral
+24,Female,Undergraduate,Other,3.8,Facebook,No,6.8,6.9,Neutral
+23,Female,Undergraduate,Germany,6.1,Snapchat,Yes,5.3,5.7,Negative
+18,Male,High School,Canada,6.1,Instagram,Yes,5.6,4.6,Negative
+18,Female,Undergraduate,Other,7.7,Facebook,No,5.4,4.0,Negative
+18,Male,High School,Other,5.0,Snapchat,Yes,6.5,6.8,Neutral
+20,Female,Graduate,Other,5.9,Youtube,Yes,5.0,5.6,Negative
+18,Female,Undergraduate,Other,8.0,Twitter,Yes,5.4,5.7,Negative
+20,Male,Graduate,Germany,4.4,Youtube,No,6.1,6.5,Neutral
+20,Male,High School,India,7.5,Linkedin,No,5.2,5.2,Negative
+22,Male,Graduate,India,5.5,Twitter,Yes,7.1,7.0,Neutral
+22,Male,Undergraduate,Other,6.0,Instagram,Yes,5.8,5.5,Negative
+21,Male,Undergraduate,Canada,2.1,Twitter,No,8.8,7.0,Positive
+22,Male,Undergraduate,Other,4.1,Facebook,No,6.7,6.3,Neutral
+18,Female,Graduate,Other,5.6,Twitter,Yes,5.6,4.4,Negative
+23,Male,Undergraduate,India,1.8,Instagram,No,7.8,7.0,Positive
+22,Male,Graduate,Other,4.7,Facebook,Yes,6.6,6.9,Neutral
+23,Male,Undergraduate,Uk,3.9,Twitter,No,7.3,7.0,Positive
+22,Female,Undergraduate,Other,6.6,Youtube,Yes,5.0,4.1,Negative
+21,Male,High School,Other,5.9,Facebook,Yes,4.6,5.2,Negative
+24,Female,High School,Other,3.8,Facebook,Yes,7.5,8.8,Positive
+18,Female,High School,Usa,7.2,Youtube,Yes,5.5,5.8,Negative
+24,Female,Graduate,Other,7.5,Youtube,No,4.9,4.9,Negative
+18,Male,High School,Other,1.6,Snapchat,No,8.4,7.7,Positive
+22,Male,High School,Uk,8.1,Snapchat,Yes,5.4,5.1,Negative
+18,Male,Undergraduate,Other,7.1,Instagram,Yes,5.9,4.8,Negative
+23,Male,High School,India,2.7,Instagram,No,8.8,8.4,Positive
+24,Male,Graduate,Other,5.8,Snapchat,Yes,4.8,4.9,Negative
+21,Male,High School,Usa,6.8,Facebook,Yes,5.7,5.6,Negative
+24,Male,Undergraduate,Other,7.4,Twitter,Yes,5.3,4.1,Negative
+22,Female,Undergraduate,Canada,4.1,Youtube,Yes,7.2,6.3,Neutral
+22,Male,Undergraduate,Other,6.3,Snapchat,Yes,5.6,4.2,Negative
+24,Male,Graduate,Other,7.5,Instagram,Yes,5.7,5.7,Negative
+18,Female,Undergraduate,Other,8.0,Tiktok,Yes,4.8,5.3,Negative
+19,Male,Graduate,India,5.9,Youtube,No,6.0,7.0,Neutral
+24,Male,Graduate,Usa,4.4,Tiktok,No,6.3,6.2,Neutral
+24,Male,High School,Other,7.0,Youtube,Yes,5.6,5.7,Negative
+21,Female,Graduate,Other,8.0,Twitter,No,5.2,5.6,Negative
+21,Male,High School,Canada,2.5,Instagram,No,7.0,8.2,Positive
+19,Female,Graduate,Australia,6.2,Facebook,Yes,5.2,5.9,Negative
+21,Female,High School,Other,7.4,Linkedin,Yes,4.6,5.4,Negative
+20,Female,High School,Usa,4.6,Youtube,No,6.1,6.7,Neutral
+18,Male,Graduate,Other,6.3,Facebook,Yes,4.8,5.0,Negative
+24,Female,Undergraduate,Germany,3.2,Tiktok,No,7.9,7.4,Positive
+19,Female,Graduate,Other,5.4,Linkedin,No,7.1,6.5,Neutral
+24,Male,Undergraduate,Other,2.5,Linkedin,No,7.9,8.8,Positive
+21,Female,Graduate,Other,2.0,Linkedin,No,8.7,8.4,Positive
+23,Female,Undergraduate,Other,2.8,Twitter,No,8.5,8.3,Positive
+22,Female,High School,Other,5.2,Tiktok,Yes,6.3,6.8,Neutral
+21,Male,Graduate,Other,5.2,Youtube,No,6.7,6.8,Neutral
+21,Female,High School,Other,8.1,Youtube,Yes,5.6,4.5,Negative
+18,Male,Graduate,Other,2.8,Instagram,No,7.3,8.2,Positive
+19,Male,High School,Other,5.9,Linkedin,No,7.4,6.5,Neutral
+22,Male,High School,Other,1.6,Tiktok,No,7.7,7.8,Positive
+18,Female,High School,Other,7.6,Snapchat,Yes,5.4,5.8,Negative
+18,Female,High School,Usa,1.9,Youtube,No,7.9,7.2,Positive
+18,Female,High School,Other,2.9,Snapchat,No,8.2,7.4,Positive
+18,Female,Undergraduate,Usa,2.1,Instagram,No,8.7,7.9,Positive
+18,Male,High School,Other,5.8,Linkedin,Yes,5.9,5.5,Negative
+18,Female,High School,Uk,3.6,Twitter,Yes,7.1,7.0,Neutral
+18,Male,Graduate,Usa,3.9,Youtube,Yes,6.0,6.7,Neutral
+20,Male,Undergraduate,Other,8.1,Linkedin,No,5.9,5.9,Negative
+20,Male,High School,Other,8.2,Twitter,Yes,5.2,5.4,Negative
+23,Male,Undergraduate,Canada,6.0,Snapchat,Yes,6.5,6.1,Neutral
+19,Female,Graduate,Other,6.1,Facebook,Yes,4.6,4.3,Negative
+22,Female,High School,Other,7.2,Tiktok,Yes,4.5,5.9,Negative
+21,Female,Graduate,Other,2.5,Facebook,No,8.7,8.3,Positive
+19,Male,Undergraduate,Uk,3.8,Snapchat,Yes,6.6,6.8,Neutral
+22,Male,Undergraduate,Usa,5.5,Youtube,Yes,5.2,4.6,Negative
+20,Male,Graduate,India,5.6,Snapchat,Yes,5.8,5.1,Negative
+22,Female,Undergraduate,Other,4.5,Snapchat,Yes,6.7,6.9,Neutral
+20,Male,High School,Other,2.8,Linkedin,No,8.5,8.7,Positive
+20,Female,Undergraduate,Other,5.5,Linkedin,No,6.5,6.8,Neutral
+18,Female,Undergraduate,Other,6.3,Linkedin,No,5.1,4.2,Negative
+22,Male,High School,Other,4.0,Youtube,No,8.5,8.5,Positive
+22,Female,High School,Uk,5.1,Facebook,Yes,7.1,6.1,Neutral
+20,Female,Undergraduate,Other,4.9,Twitter,No,6.0,7.0,Neutral
+24,Female,Undergraduate,Australia,2.2,Linkedin,No,7.1,7.1,Positive
+23,Female,High School,Other,4.0,Instagram,Yes,7.1,8.0,Positive
+21,Female,High School,Other,5.1,Linkedin,No,6.9,6.0,Neutral
+22,Male,High School,Other,3.7,Youtube,No,7.4,9.0,Positive
+19,Male,High School,Other,4.4,Tiktok,No,7.0,6.2,Neutral
+20,Male,Undergraduate,Usa,7.7,Tiktok,Yes,5.6,5.3,Negative
+19,Male,Undergraduate,Usa,6.0,Linkedin,Yes,5.5,4.7,Negative
+22,Female,Graduate,Other,7.0,Instagram,Yes,5.8,4.3,Negative
+19,Female,Undergraduate,Other,5.2,Twitter,No,6.8,6.2,Neutral
+18,Male,High School,Other,6.5,Snapchat,No,5.4,4.1,Negative
+20,Female,Graduate,Other,3.2,Tiktok,No,8.6,7.5,Positive
+23,Female,Graduate,Other,4.3,Tiktok,No,6.1,6.3,Neutral
+22,Male,Undergraduate,Australia,6.2,Youtube,No,5.5,4.8,Negative
+20,Female,Graduate,Usa,6.4,Facebook,Yes,5.5,5.7,Negative
+24,Male,Graduate,India,8.1,Linkedin,Yes,5.1,5.1,Negative
+21,Male,Undergraduate,Other,5.2,Facebook,No,7.3,6.6,Neutral
+22,Male,Undergraduate,Other,6.9,Snapchat,Yes,4.6,5.2,Negative
+22,Male,Undergraduate,Other,2.6,Youtube,No,7.7,8.9,Positive
+22,Female,Graduate,Other,1.6,Linkedin,Yes,7.1,7.4,Positive
+21,Male,High School,Other,3.8,Snapchat,No,6.7,6.8,Neutral
+22,Female,Undergraduate,Other,7.4,Tiktok,Yes,5.2,5.1,Negative
+20,Female,Undergraduate,Other,6.4,Tiktok,No,5.8,4.1,Negative
+19,Male,Undergraduate,Usa,5.1,Twitter,No,7.3,6.6,Neutral
+18,Male,Graduate,Uk,6.3,Snapchat,Yes,5.8,5.6,Negative
+23,Female,Graduate,Uk,5.7,Snapchat,Yes,5.5,4.5,Negative
+24,Female,Graduate,Other,7.3,Youtube,Yes,5.6,5.0,Negative
+19,Female,Graduate,Other,4.4,Linkedin,No,6.9,6.5,Neutral
+19,Male,Undergraduate,Other,6.5,Linkedin,Yes,5.4,5.8,Negative
+23,Male,High School,Other,3.8,Youtube,No,6.7,6.3,Neutral
+24,Male,Graduate,Other,4.8,Youtube,No,6.7,6.1,Neutral
+18,Female,Undergraduate,Other,2.5,Linkedin,No,7.3,7.3,Positive
+18,Female,Graduate,Other,2.8,Twitter,No,8.6,8.0,Positive
+21,Male,Graduate,Australia,7.2,Tiktok,Yes,4.7,5.8,Negative
+19,Female,Graduate,Uk,8.4,Snapchat,Yes,5.0,4.5,Negative
+20,Female,High School,Usa,2.5,Facebook,Yes,8.0,9.0,Positive
+19,Male,High School,Other,8.4,Snapchat,Yes,4.8,5.4,Negative
+21,Male,High School,India,2.5,Snapchat,No,7.4,8.0,Positive
+22,Female,High School,Germany,6.6,Snapchat,Yes,4.7,5.4,Negative
+19,Female,Undergraduate,Other,3.7,Linkedin,No,6.1,6.6,Neutral
+22,Female,Undergraduate,Other,2.9,Facebook,No,7.0,7.2,Positive
+23,Male,Undergraduate,Other,3.3,Instagram,No,8.8,9.0,Positive
+24,Male,Graduate,Other,7.4,Twitter,Yes,5.6,5.1,Negative
+22,Female,Undergraduate,Australia,3.0,Youtube,No,8.3,7.8,Positive
+22,Male,Undergraduate,Other,6.8,Facebook,Yes,5.2,4.3,Negative
+23,Female,Graduate,India,2.6,Facebook,Yes,7.7,8.7,Positive
+22,Male,Undergraduate,Other,6.7,Facebook,Yes,5.1,4.7,Negative
+23,Female,High School,Other,6.7,Instagram,Yes,5.8,5.5,Negative
+21,Male,Undergraduate,Canada,3.6,Youtube,Yes,6.2,6.1,Neutral
+23,Male,High School,Australia,3.4,Youtube,No,8.7,7.8,Positive
+20,Male,Undergraduate,Other,6.8,Youtube,Yes,6.0,5.1,Negative
+18,Male,Undergraduate,Other,2.4,Twitter,Yes,7.3,8.4,Positive
+18,Male,High School,Other,6.0,Snapchat,Yes,5.0,5.5,Negative
+23,Female,Graduate,Other,7.4,Instagram,Yes,4.6,4.3,Negative
+23,Female,Undergraduate,Other,4.5,Twitter,Yes,6.9,6.1,Neutral
+23,Male,Graduate,Other,6.6,Tiktok,No,5.6,5.0,Negative
+19,Male,High School,India,3.6,Facebook,No,8.8,7.9,Positive
+20,Male,Graduate,Other,2.0,Linkedin,No,7.6,7.6,Positive
+21,Female,Undergraduate,India,3.9,Facebook,No,7.8,7.1,Positive
+20,Male,High School,Other,5.5,Instagram,No,6.7,6.8,Neutral
+18,Male,High School,Other,6.7,Instagram,No,4.8,5.8,Negative
+21,Male,Undergraduate,Other,8.2,Snapchat,No,4.9,5.6,Negative
+21,Female,High School,Other,5.8,Tiktok,Yes,5.6,6.0,Negative
+18,Female,High School,Other,5.9,Snapchat,Yes,4.6,5.6,Negative
+18,Male,Undergraduate,Usa,7.2,Instagram,Yes,5.9,4.4,Negative
+24,Male,Graduate,Other,6.5,Instagram,No,5.3,4.8,Negative
+19,Female,Undergraduate,Usa,2.9,Linkedin,No,8.9,7.4,Positive
+24,Male,Undergraduate,Other,6.3,Tiktok,Yes,5.7,5.6,Negative
+18,Male,High School,Australia,4.4,Twitter,Yes,6.1,6.5,Neutral
+21,Female,Undergraduate,Other,7.1,Tiktok,Yes,5.5,4.8,Negative
+20,Female,High School,Uk,3.8,Tiktok,No,7.2,8.1,Positive
+22,Female,Undergraduate,Other,7.9,Instagram,Yes,5.4,4.7,Negative
+19,Female,High School,Other,5.6,Linkedin,Yes,6.3,6.4,Neutral
+20,Female,High School,Other,6.3,Youtube,Yes,5.2,4.6,Negative
+21,Male,Undergraduate,Other,3.2,Tiktok,No,7.1,7.1,Positive
+20,Male,Undergraduate,Other,2.0,Snapchat,Yes,7.1,9.0,Positive
+23,Male,Undergraduate,Australia,7.6,Snapchat,Yes,5.9,4.1,Negative
+23,Female,Graduate,Other,7.4,Youtube,Yes,5.7,4.2,Negative
+21,Male,Undergraduate,Other,5.6,Youtube,Yes,4.9,5.5,Negative
+19,Female,High School,Other,4.6,Linkedin,Yes,7.2,6.5,Neutral
+19,Female,Graduate,Usa,6.1,Facebook,Yes,4.8,4.2,Negative
+20,Female,Undergraduate,Other,4.2,Snapchat,No,6.2,6.7,Neutral
+22,Female,Undergraduate,Other,3.7,Linkedin,No,6.2,6.9,Neutral
+23,Male,Undergraduate,Other,6.1,Linkedin,No,5.6,4.5,Negative
+19,Female,Graduate,Usa,6.1,Tiktok,Yes,5.5,5.6,Negative
+20,Male,High School,Usa,2.7,Linkedin,No,7.6,8.9,Positive
+20,Male,Undergraduate,Other,6.0,Snapchat,No,5.8,4.9,Negative
+23,Male,Graduate,Other,6.4,Tiktok,Yes,5.4,4.6,Negative
+21,Male,Graduate,Uk,5.7,Youtube,Yes,5.3,5.8,Negative
+20,Male,High School,Other,7.0,Instagram,Yes,5.3,5.1,Negative
+23,Female,Graduate,Other,7.7,Facebook,Yes,5.7,4.6,Negative
+19,Male,Graduate,Other,6.3,Tiktok,Yes,4.8,4.0,Negative
+20,Female,Undergraduate,Other,5.7,Twitter,Yes,5.2,5.5,Negative
+18,Male,Undergraduate,Other,8.2,Linkedin,Yes,5.2,4.6,Negative
+19,Female,Undergraduate,Other,6.4,Twitter,Yes,5.5,4.4,Negative
+22,Male,High School,India,6.6,Tiktok,Yes,4.7,4.3,Negative
+18,Female,Undergraduate,Other,6.0,Linkedin,Yes,4.6,5.4,Negative
+21,Female,High School,Germany,5.9,Linkedin,Yes,5.1,5.9,Negative
+23,Female,Undergraduate,Australia,7.4,Linkedin,No,5.1,4.3,Negative
+19,Male,Graduate,Other,5.8,Snapchat,Yes,5.6,4.5,Negative
+21,Female,High School,Other,5.8,Instagram,Yes,6.0,4.4,Negative
+21,Male,High School,Other,1.8,Linkedin,No,9.0,8.2,Positive
+18,Male,Graduate,Other,6.5,Snapchat,No,5.4,4.1,Negative
+23,Male,Undergraduate,Other,3.8,Instagram,Yes,6.5,6.6,Neutral
+18,Male,High School,Other,8.0,Tiktok,Yes,5.6,4.5,Negative
+19,Male,Undergraduate,India,7.7,Twitter,Yes,5.5,4.7,Negative
+19,Male,Undergraduate,Other,8.1,Snapchat,Yes,5.2,5.0,Negative
+22,Male,Undergraduate,Other,6.2,Tiktok,No,5.2,5.8,Negative
+18,Female,Undergraduate,Other,4.9,Facebook,No,7.1,6.6,Neutral
+23,Male,High School,Other,3.9,Youtube,No,8.5,8.9,Positive
+21,Male,Undergraduate,Other,6.6,Twitter,No,5.0,6.0,Negative
+22,Male,High School,Other,6.2,Instagram,No,4.7,4.4,Negative
+24,Male,Graduate,Uk,2.4,Facebook,No,7.5,7.1,Positive
+19,Male,Undergraduate,Other,3.6,Instagram,Yes,8.7,8.5,Positive
+18,Male,High School,Other,2.8,Instagram,Yes,8.8,8.6,Positive
+23,Male,High School,Other,1.6,Youtube,No,7.1,8.1,Positive
+22,Male,High School,Usa,7.3,Facebook,Yes,5.9,4.4,Negative
+18,Female,High School,Canada,6.8,Youtube,Yes,5.2,5.2,Negative
+22,Male,Undergraduate,Other,7.7,Facebook,Yes,5.0,6.0,Negative
+23,Female,Graduate,Germany,5.5,Linkedin,No,7.3,6.9,Neutral
+22,Male,High School,Other,6.2,Tiktok,No,5.5,5.9,Negative
+24,Female,Graduate,Other,4.6,Linkedin,Yes,6.8,6.4,Neutral
+20,Male,Graduate,Other,7.2,Facebook,Yes,5.6,5.6,Negative
+24,Male,Graduate,Other,3.3,Tiktok,Yes,7.7,7.7,Positive
+23,Male,Graduate,Other,5.4,Youtube,Yes,6.6,6.4,Neutral
+23,Female,Undergraduate,Other,3.2,Tiktok,No,7.6,9.0,Positive
+18,Female,Graduate,Other,3.7,Snapchat,No,7.9,7.3,Positive
+19,Female,High School,Other,6.3,Snapchat,Yes,5.7,5.4,Negative
+21,Female,Undergraduate,Australia,7.5,Youtube,Yes,5.0,4.8,Negative
+23,Female,Graduate,Other,6.0,Facebook,Yes,6.0,5.7,Negative
+20,Male,High School,India,8.2,Tiktok,No,5.8,5.9,Negative
+18,Female,High School,Other,6.1,Youtube,Yes,5.5,4.5,Negative
+19,Female,Graduate,Other,8.2,Instagram,Yes,4.5,5.8,Negative
+24,Male,Graduate,Other,5.3,Linkedin,No,7.0,6.2,Neutral
+22,Male,Undergraduate,Other,5.8,Youtube,Yes,7.2,6.0,Neutral
+22,Female,Undergraduate,Usa,7.2,Youtube,Yes,4.6,5.4,Negative
+23,Male,Undergraduate,Uk,4.0,Snapchat,No,7.2,6.2,Neutral
+20,Female,Undergraduate,Other,3.3,Linkedin,No,7.5,8.3,Positive
+22,Male,High School,India,6.1,Snapchat,Yes,4.5,5.8,Negative
+18,Female,High School,India,6.8,Facebook,No,4.8,4.2,Negative
+24,Male,Undergraduate,Other,3.4,Snapchat,No,7.1,8.3,Positive
+24,Female,High School,Other,7.7,Instagram,Yes,4.8,4.8,Negative
+23,Female,High School,Other,7.6,Instagram,Yes,4.7,5.6,Negative
+24,Female,Graduate,India,4.7,Snapchat,No,6.6,6.8,Neutral
+20,Male,Graduate,Other,4.9,Facebook,Yes,7.4,6.1,Neutral
+23,Male,Undergraduate,Other,8.0,Linkedin,Yes,4.9,5.9,Negative
+24,Male,Graduate,Other,7.2,Youtube,No,5.9,5.9,Negative
+22,Female,High School,Usa,1.7,Linkedin,No,7.9,8.3,Positive
+24,Female,High School,Other,4.6,Tiktok,No,6.8,6.5,Neutral
+18,Male,High School,Australia,4.4,Facebook,Yes,6.5,6.5,Neutral
+24,Female,High School,Other,3.7,Tiktok,No,8.8,8.8,Positive
+18,Female,High School,Other,1.8,Youtube,No,7.9,8.0,Positive
+23,Female,High School,Usa,7.7,Youtube,No,4.9,5.8,Negative
+18,Male,Graduate,Usa,4.5,Facebook,Yes,7.2,6.5,Neutral
+22,Male,High School,Australia,8.1,Facebook,Yes,5.2,5.5,Negative
+23,Male,Undergraduate,Other,3.5,Youtube,No,7.8,7.2,Positive
+21,Female,Undergraduate,Canada,3.4,Instagram,No,7.0,7.3,Positive
+20,Male,High School,Other,4.0,Tiktok,Yes,7.1,7.3,Positive
+24,Male,Graduate,Other,3.8,Tiktok,Yes,6.0,6.1,Neutral
+23,Male,Graduate,India,3.8,Twitter,Yes,6.6,6.7,Neutral
+18,Male,Undergraduate,Other,5.6,Twitter,No,6.9,6.0,Neutral
+23,Female,Undergraduate,Australia,4.3,Instagram,No,6.4,6.5,Neutral
+22,Female,Undergraduate,Uk,4.1,Snapchat,No,6.1,6.2,Neutral
+21,Female,Undergraduate,India,2.5,Youtube,No,7.2,7.0,Positive
+23,Male,High School,India,4.5,Linkedin,Yes,6.2,6.4,Neutral
+22,Female,High School,Other,7.7,Facebook,No,5.8,5.5,Negative
+24,Male,Graduate,Usa,5.2,Facebook,Yes,7.3,6.1,Neutral
+22,Female,High School,Australia,8.0,Facebook,Yes,5.1,4.9,Negative
+23,Male,Undergraduate,Other,6.9,Snapchat,Yes,5.7,5.7,Negative
+20,Male,High School,Canada,4.3,Linkedin,No,6.6,6.7,Neutral
+20,Male,High School,Other,3.5,Youtube,No,8.3,8.2,Positive
+21,Male,Undergraduate,Uk,7.6,Linkedin,Yes,6.0,4.5,Negative
+19,Female,Graduate,Other,6.1,Linkedin,Yes,5.8,4.1,Negative
+19,Male,Graduate,Other,7.0,Youtube,Yes,5.4,5.9,Negative
+18,Male,Undergraduate,Other,6.0,Youtube,Yes,5.9,4.1,Negative
+24,Male,High School,Other,7.0,Linkedin,Yes,5.0,4.5,Negative
+23,Female,Graduate,Other,2.7,Instagram,No,7.8,8.8,Positive
+21,Male,High School,Usa,3.9,Snapchat,No,7.1,7.5,Positive
+19,Female,Graduate,Other,5.5,Twitter,Yes,5.4,5.2,Negative
+22,Male,Graduate,Other,1.9,Facebook,No,8.4,8.5,Positive
+23,Female,Undergraduate,Other,1.8,Linkedin,No,8.2,7.2,Positive
+23,Male,High School,Other,4.9,Facebook,Yes,6.3,6.1,Neutral
+20,Male,Undergraduate,Uk,4.3,Linkedin,Yes,6.2,6.2,Neutral
+19,Female,High School,Other,2.9,Youtube,Yes,7.1,8.8,Positive
+22,Female,Graduate,Germany,7.2,Facebook,Yes,5.4,5.7,Negative
+22,Male,Undergraduate,Other,7.9,Linkedin,Yes,4.7,4.1,Negative
+19,Female,Undergraduate,Germany,2.5,Instagram,No,8.3,7.2,Positive
+21,Female,Graduate,Other,3.8,Linkedin,No,7.4,7.3,Positive
+20,Female,Undergraduate,Other,5.8,Snapchat,Yes,7.2,6.1,Neutral
+20,Male,Undergraduate,Other,5.9,Facebook,Yes,5.8,4.7,Negative
+22,Male,High School,Other,2.6,Instagram,No,7.5,8.8,Positive
+18,Female,Graduate,Other,5.2,Twitter,Yes,6.8,6.9,Neutral
+21,Male,High School,Other,1.7,Snapchat,No,8.5,7.7,Positive
+20,Male,Graduate,Australia,2.8,Twitter,No,7.0,7.8,Positive
+19,Male,Graduate,Other,3.8,Facebook,No,7.4,8.8,Positive
+24,Male,High School,Other,5.1,Linkedin,Yes,6.5,6.8,Neutral
+23,Male,Graduate,India,3.7,Instagram,Yes,6.5,6.9,Neutral
+23,Female,Undergraduate,India,1.5,Snapchat,No,7.2,7.7,Positive
+18,Female,Graduate,Uk,3.5,Facebook,No,7.9,8.5,Positive
+23,Male,Graduate,Other,3.8,Facebook,No,6.5,6.4,Neutral
+21,Female,Undergraduate,Other,4.1,Youtube,No,6.2,6.6,Neutral
+21,Female,High School,Other,5.4,Snapchat,Yes,6.3,6.5,Neutral
+21,Female,Graduate,Other,6.7,Youtube,Yes,5.5,4.9,Negative
+21,Male,High School,Other,7.4,Facebook,Yes,5.3,5.5,Negative
+24,Male,Undergraduate,India,3.8,Facebook,No,6.3,6.8,Neutral
+19,Male,Graduate,Other,7.4,Linkedin,Yes,5.7,5.7,Negative
+22,Female,Undergraduate,Other,2.0,Linkedin,No,7.5,8.3,Positive
+22,Male,Graduate,Other,7.3,Facebook,Yes,5.8,5.3,Negative
+24,Female,High School,Canada,5.8,Facebook,Yes,5.5,4.1,Negative
+22,Female,Undergraduate,Canada,7.2,Snapchat,Yes,5.1,4.6,Negative
+24,Female,Graduate,Other,3.6,Linkedin,No,8.4,7.6,Positive
+21,Female,High School,Other,7.6,Tiktok,Yes,5.2,4.1,Negative
+22,Female,Undergraduate,Other,3.8,Tiktok,No,7.4,6.8,Neutral
+21,Male,Undergraduate,Other,6.1,Twitter,Yes,5.8,4.4,Negative
+20,Female,Graduate,Uk,2.9,Tiktok,No,7.5,7.9,Positive
+24,Female,High School,Other,3.7,Instagram,Yes,8.8,9.0,Positive
+21,Female,Undergraduate,Australia,7.0,Facebook,Yes,5.9,4.1,Negative
+22,Female,Undergraduate,Other,3.9,Instagram,No,7.7,8.3,Positive
+19,Male,High School,Other,6.0,Youtube,Yes,5.6,4.2,Negative
+18,Male,Undergraduate,Other,2.3,Tiktok,No,8.0,7.2,Positive
+22,Female,Undergraduate,Other,2.3,Tiktok,Yes,8.0,8.5,Positive
+19,Male,High School,India,3.5,Twitter,Yes,6.0,7.0,Neutral
+22,Male,High School,Other,7.8,Instagram,No,6.0,5.3,Negative
+19,Male,Undergraduate,Uk,7.4,Instagram,Yes,5.2,4.7,Negative
+20,Female,Undergraduate,Germany,3.2,Linkedin,No,8.9,7.5,Positive
+23,Male,Graduate,Australia,5.8,Twitter,Yes,4.8,5.0,Negative
+21,Female,Undergraduate,Other,6.9,Instagram,Yes,5.7,4.6,Negative
+22,Male,High School,Other,2.6,Twitter,No,8.2,7.2,Positive
+20,Male,Undergraduate,Other,2.3,Youtube,No,7.2,7.4,Positive
+23,Male,Graduate,Usa,5.5,Instagram,Yes,5.9,4.3,Negative
+24,Male,Graduate,Australia,4.0,Snapchat,No,8.6,8.6,Positive
+19,Male,Undergraduate,Other,6.2,Linkedin,No,4.7,4.3,Negative
+18,Male,Graduate,Other,4.7,Snapchat,No,6.1,6.6,Neutral
+20,Female,Graduate,Uk,3.7,Youtube,No,8.6,8.4,Positive
+19,Female,Undergraduate,Other,6.0,Linkedin,No,6.0,5.8,Negative
+24,Male,Graduate,Other,7.8,Tiktok,Yes,5.0,4.8,Negative
+20,Male,Graduate,Usa,3.9,Instagram,No,6.6,6.8,Neutral
+19,Female,Undergraduate,Other,7.2,Youtube,Yes,5.9,5.0,Negative
+21,Female,High School,Other,6.2,Twitter,No,5.4,5.4,Negative
+21,Female,Undergraduate,Canada,7.7,Twitter,Yes,5.6,4.5,Negative
+22,Male,High School,Usa,4.0,Twitter,No,7.6,8.6,Positive
+22,Female,Undergraduate,Usa,4.2,Linkedin,No,6.8,6.5,Neutral
+24,Female,Graduate,Usa,3.9,Linkedin,No,7.2,6.7,Neutral
+21,Male,High School,Uk,4.7,Tiktok,Yes,6.2,6.3,Neutral
+23,Male,High School,India,7.3,Snapchat,No,5.0,5.8,Negative
+23,Female,High School,India,6.4,Tiktok,No,5.3,4.9,Negative
+20,Female,Graduate,Other,3.3,Youtube,No,7.4,7.1,Positive
+19,Female,Graduate,Other,6.7,Twitter,Yes,6.0,4.6,Negative
+21,Male,High School,Other,7.6,Facebook,Yes,5.1,4.3,Negative
+23,Male,High School,Other,4.5,Instagram,Yes,6.6,6.3,Neutral
+19,Male,Graduate,Other,3.0,Youtube,No,7.1,8.3,Positive
+21,Female,High School,Other,6.2,Facebook,No,5.1,4.6,Negative
+18,Female,High School,Other,6.6,Instagram,Yes,5.4,5.4,Negative
+23,Male,Graduate,Other,8.4,Twitter,Yes,4.6,5.6,Negative
+23,Female,Undergraduate,Uk,7.0,Snapchat,Yes,5.6,5.9,Negative
+23,Female,High School,Usa,7.9,Snapchat,Yes,5.8,5.1,Negative
+24,Female,Graduate,Other,3.6,Facebook,No,8.4,8.9,Positive
+24,Male,Undergraduate,Canada,5.5,Snapchat,Yes,4.6,5.1,Negative
+21,Male,Graduate,Other,2.0,Instagram,No,7.1,7.7,Positive
+19,Male,High School,Australia,5.8,Facebook,Yes,7.4,6.2,Neutral
+18,Female,Graduate,Other,6.3,Youtube,Yes,5.5,4.2,Negative
+19,Male,Undergraduate,Other,3.2,Linkedin,No,9.0,8.3,Positive
+24,Female,High School,Other,1.7,Youtube,No,8.5,8.8,Positive
+18,Female,Graduate,Other,7.0,Snapchat,Yes,4.8,4.4,Negative
+22,Male,Undergraduate,Other,4.8,Snapchat,No,6.4,6.4,Neutral
+24,Female,Undergraduate,Other,6.4,Facebook,No,5.0,4.5,Negative
+23,Male,Undergraduate,India,1.8,Tiktok,Yes,8.7,7.5,Positive
+18,Male,Graduate,Other,7.0,Twitter,Yes,5.1,4.8,Negative
+22,Male,High School,Other,2.6,Youtube,No,7.7,8.4,Positive
+21,Female,High School,Other,1.7,Twitter,No,7.3,8.0,Positive
+20,Male,Graduate,Other,5.0,Instagram,No,7.0,6.8,Neutral
+23,Male,Undergraduate,Other,6.0,Instagram,Yes,5.4,5.1,Negative
+19,Female,Undergraduate,Other,8.3,Youtube,No,5.9,4.7,Negative
+21,Male,High School,Other,3.7,Linkedin,No,7.0,8.5,Positive
+18,Female,Graduate,Other,8.4,Snapchat,Yes,5.5,5.6,Negative
+19,Female,Undergraduate,Other,5.5,Twitter,No,5.1,5.3,Negative
+21,Male,Graduate,Other,8.0,Youtube,Yes,5.0,4.6,Negative
+22,Male,Undergraduate,Australia,2.2,Youtube,No,8.6,8.6,Positive
+22,Female,Undergraduate,Other,7.2,Twitter,Yes,5.9,5.3,Negative
+18,Male,Graduate,Other,5.9,Instagram,Yes,5.6,4.5,Negative
+24,Male,Undergraduate,Other,7.0,Instagram,Yes,5.8,5.1,Negative
+18,Female,Graduate,Germany,1.9,Youtube,No,7.7,7.8,Positive
+20,Male,Graduate,Other,6.0,Youtube,Yes,5.3,5.0,Negative
+18,Male,High School,India,5.3,Snapchat,No,6.3,6.6,Neutral
+18,Male,Undergraduate,Other,7.1,Snapchat,No,4.6,5.2,Negative
+22,Female,Graduate,Other,6.2,Youtube,Yes,5.6,4.6,Negative
+19,Female,Undergraduate,Other,5.2,Instagram,Yes,6.5,6.0,Negative
+22,Male,Graduate,India,2.1,Twitter,No,7.5,8.0,Neutral
+20,Female,Undergraduate,Usa,6.0,Tiktok,Yes,5.0,5.0,Negative
+18,Male,High School,Uk,3.0,Youtube,No,7.0,7.0,Positive
+21,Male,Graduate,Canada,4.5,Facebook,Yes,6.0,6.0,Negative
+19,Female,Undergraduate,Australia,7.2,Instagram,Yes,4.5,4.0,Negative
+23,Male,Graduate,Germany,1.5,Linkedin,No,8.0,9.0,Neutral
+20,Female,Undergraduate,Other,5.8,Snapchat,Yes,6.0,6.0,Negative
+18,Male,High School,Other,4.0,Tiktok,No,6.5,7.0,Positive
+21,Female,Graduate,Other,3.3,Instagram,No,7.0,7.0,Positive
+19,Male,Undergraduate,Other,4.8,Snapchat,Yes,6.2,5.0,Negative
+20,Female,Undergraduate,Spain,5.5,Tiktok,Yes,5.8,6.0,Negative
+22,Male,Graduate,Other,2.8,Linkedin,No,7.2,8.0,Positive
+18,Female,High School,Other,6.5,Instagram,Yes,5.5,5.0,Negative
+21,Male,Undergraduate,Other,3.7,Youtube,No,6.8,7.0,Positive
+20,Female,Undergraduate,Other,4.2,Tiktok,Yes,6.0,6.0,Negative
+24,Male,Graduate,Other,2.0,Linkedin,No,7.8,8.0,Neutral
+19,Female,High School,Other,5.0,Instagram,Yes,5.7,5.0,Negative
+21,Male,Undergraduate,Denmark,3.5,Facebook,No,6.7,7.0,Positive
+20,Female,Undergraduate,Other,4.7,Snapchat,Yes,5.9,6.0,Negative
+18,Male,High School,Other,5.3,Tiktok,Yes,5.5,5.0,Negative
+23,Female,Graduate,Other,2.5,Linkedin,No,7.3,8.0,Positive
+19,Male,Undergraduate,Other,4.9,Instagram,Yes,5.8,6.0,Negative
+20,Female,Undergraduate,Other,5.7,Tiktok,Yes,5.4,5.0,Negative
+22,Male,Graduate,Other,3.2,Facebook,No,6.9,7.0,Positive
+19,Female,High School,Other,6.1,Instagram,Yes,5.2,5.0,Negative
+21,Male,Undergraduate,Other,3.8,Youtube,No,6.6,7.0,Positive
+20,Female,Undergraduate,Other,4.4,Tiktok,Yes,5.9,6.0,Negative
+24,Male,Graduate,Other,2.2,Linkedin,No,7.4,8.0,Neutral
+19,Female,High School,Other,5.9,Instagram,Yes,5.3,5.0,Negative
+21,Male,Undergraduate,Other,3.6,Facebook,No,6.7,7.0,Positive
+20,Female,Undergraduate,Other,4.8,Snapchat,Yes,5.7,6.0,Negative
+18,Male,High School,Other,5.4,Tiktok,Yes,5.4,5.0,Negative
+23,Female,Graduate,Other,2.6,Linkedin,No,7.2,8.0,Positive
+19,Male,Undergraduate,Other,4.7,Instagram,Yes,5.8,6.0,Negative
+20,Female,Undergraduate,Turkey,5.6,Tiktok,Yes,5.5,5.0,Negative
+22,Male,Graduate,Other,3.1,Facebook,No,6.8,7.0,Positive
+19,Female,High School,Other,6.2,Instagram,Yes,5.1,5.0,Negative
+21,Male,Undergraduate,Other,3.9,Youtube,No,6.5,7.0,Negative
+20,Female,Undergraduate,Other,4.5,Tiktok,Yes,5.8,6.0,Negative
+24,Male,Graduate,Other,2.3,Linkedin,No,7.3,8.0,Positive
+19,Female,High School,Other,5.8,Instagram,Yes,5.4,5.0,Negative
+21,Male,Undergraduate,Other,3.7,Facebook,No,6.6,7.0,Positive
+20,Female,Undergraduate,Other,4.6,Snapchat,Yes,5.7,6.0,Negative
+18,Male,High School,Other,5.5,Tiktok,Yes,5.3,5.0,Negative
+23,Female,Graduate,Other,2.7,Linkedin,No,7.1,8.0,Positive
+19,Male,Undergraduate,Other,4.8,Instagram,Yes,5.9,6.0,Negative
+20,Female,Undergraduate,Other,5.5,Tiktok,Yes,5.6,5.0,Negative
+22,Male,Graduate,Other,3.3,Facebook,No,6.7,7.0,Positive
+19,Female,High School,Other,6.3,Instagram,Yes,5.2,5.0,Negative
+21,Male,Undergraduate,Other,3.8,Youtube,No,6.4,7.0,Negative
+20,Female,Undergraduate,Other,4.7,Tiktok,Yes,5.8,6.0,Negative
+24,Male,Graduate,Other,2.4,Linkedin,No,7.2,8.0,Positive
+19,Female,High School,Other,5.7,Instagram,Yes,5.5,5.0,Negative
+21,Male,Undergraduate,Other,3.6,Facebook,No,6.5,7.0,Positive
+20,Female,Undergraduate,Other,4.9,Snapchat,Yes,5.6,6.0,Negative
+18,Male,High School,Other,5.6,Tiktok,Yes,5.2,5.0,Negative
+23,Female,Graduate,Other,2.8,Linkedin,No,7.0,8.0,Positive
+19,Male,Undergraduate,Other,4.6,Instagram,Yes,5.9,6.0,Negative
+20,Female,Undergraduate,Other,5.4,Tiktok,Yes,5.7,5.0,Negative
+22,Male,Graduate,Other,3.1,Facebook,No,7.1,7.0,Positive
+19,Female,Undergraduate,Other,5.6,Instagram,Yes,5.6,5.0,Negative
+20,Male,Undergraduate,Other,4.2,Tiktok,Yes,6.0,6.0,Negative
+18,Female,High School,Other,6.1,Snapchat,Yes,5.2,4.0,Negative
+23,Male,Graduate,Other,2.3,Linkedin,No,7.4,8.0,Neutral
+21,Female,Undergraduate,Other,4.8,Instagram,Yes,5.8,6.0,Negative
+20,Male,Undergraduate,Other,3.9,Youtube,No,6.5,7.0,Negative
+19,Female,High School,Other,5.7,Tiktok,Yes,5.4,5.0,Negative
+22,Male,Graduate,Other,2.8,Linkedin,No,7.2,8.0,Positive
+20,Female,Undergraduate,Other,4.5,Instagram,Yes,5.9,6.0,Negative
+18,Male,High School,Other,5.4,Snapchat,Yes,5.5,5.0,Negative
+21,Female,Graduate,Other,3.2,Facebook,No,6.8,7.0,Positive
+19,Male,Undergraduate,Other,4.9,Tiktok,Yes,5.7,6.0,Negative
+20,Female,Undergraduate,Other,5.8,Instagram,Yes,5.3,5.0,Negative
+23,Male,Graduate,Other,2.5,Linkedin,No,7.3,8.0,Positive
+21,Female,Undergraduate,Other,4.6,Snapchat,Yes,5.8,6.0,Negative
+19,Male,High School,Other,5.5,Tiktok,Yes,5.4,5.0,Negative
+22,Female,Graduate,Other,2.9,Facebook,No,7.0,7.0,Positive
+20,Male,Undergraduate,Other,4.7,Youtube,Yes,5.9,6.0,Negative
+18,Female,High School,Other,5.9,Instagram,Yes,5.2,5.0,Negative
+21,Male,Graduate,Other,3.0,Linkedin,No,7.1,8.0,Positive
+19,Female,Undergraduate,Other,4.8,Tiktok,Yes,5.7,6.0,Negative
+20,Male,Undergraduate,Other,3.8,Facebook,No,6.6,7.0,Negative
+22,Female,Graduate,Other,2.7,Linkedin,No,7.2,8.0,Positive
+18,Male,High School,Other,5.6,Snapchat,Yes,5.3,5.0,Negative
+21,Female,Undergraduate,Other,4.5,Instagram,Yes,5.8,6.0,Negative
+19,Male,High School,Other,5.3,Tiktok,Yes,5.5,5.0,Negative
+23,Female,Graduate,Other,2.6,Linkedin,No,7.3,8.0,Positive
+20,Male,Undergraduate,Other,4.4,Youtube,Yes,6.0,6.0,Negative
+18,Female,High School,Other,5.8,Instagram,Yes,5.2,5.0,Negative
+22,Male,Graduate,Other,2.9,Facebook,No,7.0,7.0,Positive
+19,Female,Undergraduate,Other,4.7,Tiktok,Yes,5.8,6.0,Negative
+21,Male,Undergraduate,Other,3.7,Snapchat,No,6.5,7.0,Negative
+20,Female,High School,Other,5.5,Instagram,Yes,5.4,5.0,Negative
+23,Male,Graduate,Other,2.4,Linkedin,No,7.4,8.0,Positive
+19,Female,Undergraduate,Other,4.9,Tiktok,Yes,5.7,6.0,Negative
+18,Male,High School,Other,5.7,Snapchat,Yes,5.3,5.0,Negative
+22,Female,Graduate,Other,2.8,Linkedin,No,7.1,8.0,Positive
+20,Male,Undergraduate,Other,4.6,Instagram,Yes,5.9,6.0,Negative
+21,Female,Undergraduate,Other,5.4,Tiktok,Yes,5.5,5.0,Negative
+19,Male,High School,Other,5.8,Youtube,Yes,5.2,5.0,Negative
+23,Female,Graduate,Other,2.5,Linkedin,No,7.3,8.0,Positive
+20,Male,Undergraduate,Other,4.7,Facebook,Yes,5.8,6.0,Negative
+18,Female,High School,Other,5.6,Instagram,Yes,5.4,5.0,Negative
+22,Male,Graduate,Other,2.9,Linkedin,No,7.0,7.0,Positive
+19,Female,Undergraduate,Other,4.8,Tiktok,Yes,5.7,6.0,Negative
+21,Male,Undergraduate,Other,3.8,Youtube,No,6.6,7.0,Negative
+20,Female,High School,Other,5.5,Snapchat,Yes,5.5,5.0,Negative
+23,Male,Graduate,Other,2.6,Linkedin,No,7.2,8.0,Positive
+19,Female,Undergraduate,Other,4.9,Instagram,Yes,5.8,6.0,Negative
+20,Male,Undergraduate,Other,6.1,Instagram,Yes,6.2,5.0,Negative
+21,Female,Undergraduate,India,5.8,Tiktok,Yes,5.9,6.0,Negative
+19,Male,Undergraduate,Other,4.9,Facebook,No,7.1,7.0,Positive
+22,Female,Graduate,Other,5.5,Instagram,Yes,6.0,5.0,Negative
+20,Male,Undergraduate,Other,5.2,Tiktok,Yes,6.3,6.0,Negative
+19,Female,Undergraduate,Other,4.8,Instagram,No,7.2,8.0,Positive
+21,Male,Graduate,Other,6.0,Facebook,Yes,5.8,5.0,Negative
+20,Female,Undergraduate,India,5.7,Instagram,Yes,6.1,6.0,Negative
+22,Male,Graduate,Other,4.7,Tiktok,No,7.3,7.0,Positive
+19,Female,Undergraduate,Other,5.4,Instagram,Yes,6.2,5.0,Negative
+20,Male,Undergraduate,Other,5.9,Facebook,Yes,5.9,6.0,Negative
+21,Female,Graduate,Other,4.6,Instagram,No,7.4,8.0,Positive
+19,Male,Undergraduate,Other,5.3,Tiktok,Yes,6.3,5.0,Negative
+22,Female,Graduate,India,5.8,Instagram,Yes,5.8,6.0,Negative
+20,Male,Undergraduate,Other,4.5,Facebook,No,7.5,7.0,Positive
+21,Female,Graduate,Other,5.2,Instagram,Yes,6.4,5.0,Negative
+19,Male,Undergraduate,Other,5.7,Tiktok,Yes,5.7,6.0,Negative
+20,Female,Undergraduate,Other,4.4,Instagram,No,7.6,8.0,Positive
+22,Male,Graduate,Other,5.1,Facebook,Yes,6.5,5.0,Negative
+21,Female,Graduate,India,5.6,Instagram,Yes,5.6,6.0,Negative
+19,Male,Undergraduate,Other,4.3,Tiktok,No,7.7,7.0,Positive
+20,Female,Undergraduate,Other,5.0,Instagram,Yes,6.6,5.0,Negative
+22,Male,Graduate,Other,5.5,Facebook,Yes,5.5,6.0,Negative
+21,Female,Graduate,Other,4.2,Instagram,No,7.8,8.0,Positive
+19,Male,Undergraduate,Other,4.9,Tiktok,Yes,6.7,5.0,Negative
+20,Female,Undergraduate,India,5.4,Instagram,Yes,5.4,6.0,Negative
+22,Male,Graduate,Other,4.1,Facebook,No,7.9,7.0,Positive
+21,Female,Graduate,Other,4.8,Instagram,Yes,6.8,5.0,Negative
+19,Male,Undergraduate,Other,5.3,Tiktok,Yes,5.3,6.0,Negative
+20,Female,Undergraduate,Other,4.0,Instagram,No,8.0,8.0,Positive
+22,Male,Graduate,Other,4.7,Facebook,Yes,6.9,5.0,Negative
+21,Female,Graduate,India,5.2,Instagram,Yes,5.2,6.0,Negative
+19,Male,Undergraduate,Other,3.9,Tiktok,No,8.1,7.0,Positive
+20,Female,Undergraduate,Other,4.6,Instagram,Yes,7.0,5.0,Negative
+22,Male,Graduate,Other,5.1,Facebook,Yes,5.1,6.0,Negative
+21,Female,Graduate,Other,3.8,Instagram,No,8.2,8.0,Positive
+19,Male,Undergraduate,Other,4.5,Tiktok,Yes,7.1,5.0,Negative
+20,Female,Undergraduate,India,5.0,Instagram,Yes,5.0,6.0,Negative
+22,Male,Graduate,Other,3.7,Facebook,No,8.3,7.0,Positive
+21,Female,Graduate,Other,4.4,Instagram,Yes,7.2,5.0,Negative
+19,Male,Undergraduate,Other,4.9,Tiktok,Yes,4.9,6.0,Negative
+20,Female,Undergraduate,Other,3.6,Instagram,No,8.4,8.0,Positive
+22,Male,Graduate,Other,4.3,Facebook,Yes,7.3,5.0,Negative
+21,Female,Graduate,India,4.8,Instagram,Yes,4.8,6.0,Negative
+19,Male,Undergraduate,Other,3.5,Tiktok,No,8.5,7.0,Positive
+20,Female,Undergraduate,Other,4.2,Instagram,Yes,7.4,5.0,Negative
+22,Male,Graduate,Other,4.7,Facebook,Yes,4.7,6.0,Negative
+21,Female,Graduate,Other,3.4,Instagram,No,8.6,8.0,Positive
+19,Male,Undergraduate,Other,4.1,Tiktok,Yes,7.5,5.0,Negative
+20,Female,Undergraduate,India,4.6,Instagram,Yes,4.6,6.0,Negative
+19,Female,Undergraduate,Other,5.3,Instagram,Yes,6.1,5.0,Negative
+21,Male,Graduate,India,4.8,Facebook,No,7.2,7.0,Negative
+20,Female,Undergraduate,Other,5.5,Tiktok,Yes,5.9,6.0,Negative
+22,Male,Graduate,Other,4.7,Instagram,Yes,6.3,5.0,Negative
+19,Female,Undergraduate,Other,5.1,Facebook,No,7.0,7.0,Positive
+21,Male,Graduate,Other,5.4,Tiktok,Yes,6.0,6.0,Negative
+20,Female,Undergraduate,Other,4.9,Instagram,Yes,6.4,5.0,Negative
+22,Male,Graduate,India,5.2,Facebook,No,7.1,7.0,Negative
+19,Female,Undergraduate,Other,5.6,Tiktok,Yes,5.8,6.0,Negative
+21,Male,Graduate,Other,4.6,Instagram,Yes,6.5,5.0,Negative
+20,Female,Undergraduate,Other,5.0,Facebook,No,7.3,7.0,Positive
+22,Male,Graduate,Other,5.3,Tiktok,Yes,5.7,6.0,Negative
+19,Female,Undergraduate,Other,4.8,Instagram,Yes,6.6,5.0,Negative
+21,Male,Graduate,India,5.1,Facebook,No,7.4,7.0,Negative
+20,Female,Undergraduate,Other,5.7,Tiktok,Yes,5.6,6.0,Negative
+22,Male,Graduate,Other,4.5,Instagram,Yes,6.7,5.0,Negative
+19,Female,Undergraduate,Other,4.9,Facebook,No,7.5,7.0,Positive
+21,Male,Graduate,Other,5.2,Tiktok,Yes,5.5,6.0,Negative
+20,Female,Undergraduate,Other,4.7,Instagram,Yes,6.8,5.0,Negative
+22,Male,Graduate,India,5.0,Facebook,No,7.6,7.0,Negative
+19,Female,Undergraduate,Other,5.8,Tiktok,Yes,5.4,6.0,Negative
+21,Male,Graduate,Other,4.4,Instagram,Yes,6.9,5.0,Negative
+20,Female,Undergraduate,Other,4.8,Facebook,No,7.7,7.0,Positive
+22,Male,Graduate,Other,5.1,Tiktok,Yes,5.3,6.0,Negative
+19,Female,Undergraduate,Other,4.6,Instagram,Yes,7.0,5.0,Negative
+21,Male,Graduate,India,4.9,Facebook,No,7.8,7.0,Negative
+20,Female,Undergraduate,Other,5.9,Tiktok,Yes,5.2,6.0,Negative
+22,Male,Graduate,Other,4.3,Instagram,Yes,7.1,5.0,Negative
+19,Female,Undergraduate,Other,4.7,Facebook,No,7.9,7.0,Positive
+21,Male,Graduate,Other,5.0,Tiktok,Yes,5.1,6.0,Negative
+20,Female,Undergraduate,Other,4.5,Instagram,Yes,7.2,5.0,Negative
+22,Male,Graduate,India,4.8,Facebook,No,8.0,7.0,Negative
+19,Female,Undergraduate,Other,6.0,Tiktok,Yes,5.0,6.0,Negative
+21,Male,Graduate,Other,4.2,Instagram,Yes,7.3,5.0,Negative
+20,Female,Undergraduate,Other,4.6,Facebook,No,8.1,7.0,Positive
+22,Male,Graduate,Other,4.9,Tiktok,Yes,4.9,6.0,Negative
+19,Female,Undergraduate,Other,4.4,Instagram,Yes,7.4,5.0,Negative
+21,Male,Graduate,India,4.7,Facebook,No,8.2,7.0,Negative
+20,Female,Undergraduate,Other,6.1,Tiktok,Yes,4.8,6.0,Negative
+22,Male,Graduate,Other,4.1,Instagram,Yes,7.5,5.0,Negative
+19,Female,Undergraduate,Other,4.5,Facebook,No,8.3,7.0,Positive
+21,Male,Graduate,Other,4.8,Tiktok,Yes,4.7,6.0,Negative
+20,Female,Undergraduate,Other,4.3,Instagram,Yes,7.6,5.0,Negative
+22,Male,Graduate,India,4.6,Facebook,No,8.4,7.0,Negative
+19,Female,Undergraduate,Other,6.2,Tiktok,Yes,4.6,6.0,Negative
+21,Male,Graduate,Other,4.0,Instagram,Yes,7.7,5.0,Negative
+20,Female,Undergraduate,Other,4.4,Facebook,No,8.5,7.0,Positive
+22,Male,Graduate,Other,4.7,Tiktok,Yes,4.5,6.0,Negative
+19,Female,Undergraduate,Other,4.2,Instagram,Yes,7.8,5.0,Negative
+21,Male,Graduate,India,4.5,Facebook,No,8.6,7.0,Negative
+20,Female,Undergraduate,Other,6.3,Tiktok,Yes,4.4,6.0,Negative
+22,Male,Graduate,Other,3.9,Instagram,Yes,7.9,5.0,Negative
+19,Female,Undergraduate,Other,4.3,Facebook,No,8.7,7.0,Positive
+21,Male,Graduate,Other,4.6,Tiktok,Yes,4.3,6.0,Negative
+20,Female,Undergraduate,Other,4.1,Instagram,Yes,8.0,5.0,Negative
+22,Male,Graduate,India,4.4,Facebook,No,8.8,7.0,Negative
+19,Female,Undergraduate,Other,6.4,Tiktok,Yes,4.2,6.0,Negative
+21,Male,Graduate,Other,3.8,Instagram,Yes,8.1,5.0,Negative
+20,Female,Undergraduate,Other,4.2,Facebook,No,8.9,7.0,Positive
+22,Male,Graduate,Other,4.5,Tiktok,Yes,4.1,6.0,Negative
+19,Female,Undergraduate,Usa,6.5,Instagram,Yes,6.0,5.0,Negative
+21,Male,Graduate,Uk,5.8,Tiktok,Yes,6.5,6.0,Negative
+20,Female,Undergraduate,Australia,4.5,Instagram,No,7.5,8.0,Positive
+22,Male,Graduate,Germany,4.2,Facebook,No,7.8,7.0,Positive
+19,Female,Undergraduate,Other,3.8,Other,No,7.9,8.0,Neutral
+21,Male,Graduate,Other,5.5,Instagram,Yes,6.8,6.0,Negative
+20,Female,Undergraduate,Other,5.2,Other,Yes,6.5,6.0,Negative
+22,Male,Graduate,Other,4.8,Other,No,7.2,7.0,Positive
+19,Female,Undergraduate,Usa,7.0,Tiktok,Yes,5.8,4.0,Negative
+21,Male,Graduate,Uk,5.5,Instagram,Yes,6.7,6.0,Negative
+20,Female,Undergraduate,Australia,4.7,Facebook,No,7.4,7.0,Positive
+22,Male,Graduate,Germany,4.0,Instagram,No,7.9,8.0,Positive
+19,Female,Undergraduate,Other,3.5,Other,No,8.0,8.0,Neutral
+21,Male,Graduate,Other,5.7,Tiktok,Yes,6.5,5.0,Negative
+20,Female,Undergraduate,Other,5.0,Other,Yes,6.8,6.0,Negative
+22,Male,Graduate,Other,4.5,Other,No,7.4,7.0,Positive
+19,Female,Undergraduate,Usa,6.8,Instagram,Yes,5.9,4.0,Negative
+21,Male,Graduate,Uk,5.6,Facebook,Yes,6.6,6.0,Negative
+20,Female,Undergraduate,Australia,4.6,Instagram,No,7.3,7.0,Positive
+22,Male,Graduate,Germany,4.1,Facebook,No,7.7,8.0,Positive
+19,Female,Undergraduate,Other,3.7,Other,No,7.8,8.0,Neutral
+21,Male,Graduate,Other,5.4,Instagram,Yes,6.7,5.0,Negative
+20,Female,Undergraduate,Other,5.1,Other,Yes,6.6,6.0,Negative
+22,Male,Graduate,Other,4.7,Other,No,7.3,7.0,Positive
+19,Female,Undergraduate,Usa,6.9,Tiktok,Yes,5.7,4.0,Negative
+21,Male,Graduate,Uk,5.7,Instagram,Yes,6.4,6.0,Negative
+20,Female,Undergraduate,Australia,4.8,Facebook,No,7.2,7.0,Positive
+22,Male,Graduate,Germany,3.9,Instagram,No,7.8,8.0,Positive
+19,Female,Undergraduate,Other,3.6,Other,No,8.1,8.0,Neutral
+21,Male,Graduate,Other,5.6,Tiktok,Yes,6.6,5.0,Negative
+20,Female,Undergraduate,Other,4.9,Other,Yes,6.9,6.0,Negative
+22,Male,Graduate,Other,4.6,Other,No,7.5,7.0,Positive
+19,Female,Undergraduate,Usa,6.7,Instagram,Yes,5.8,4.0,Negative
+21,Male,Graduate,Uk,5.4,Facebook,Yes,6.5,6.0,Negative
+20,Female,Undergraduate,Australia,4.4,Instagram,No,7.4,7.0,Positive
+22,Male,Graduate,Germany,4.0,Facebook,No,7.6,8.0,Positive
+19,Female,Undergraduate,Other,3.4,Other,No,8.2,8.0,Neutral
+21,Male,Graduate,Other,5.3,Instagram,Yes,6.8,5.0,Negative
+20,Female,Undergraduate,Other,5.0,Other,Yes,6.7,6.0,Negative
+22,Male,Graduate,Other,4.4,Other,No,7.6,7.0,Positive
+19,Female,Undergraduate,Usa,6.6,Tiktok,Yes,5.6,4.0,Negative
+21,Male,Graduate,Uk,5.3,Instagram,Yes,6.3,6.0,Negative
+20,Female,Undergraduate,Australia,4.3,Facebook,No,7.5,7.0,Positive
+22,Male,Graduate,Germany,3.8,Instagram,No,7.7,8.0,Positive
+19,Female,Undergraduate,Other,3.3,Other,No,8.3,8.0,Neutral
+21,Male,Graduate,Other,5.2,Tiktok,Yes,6.9,5.0,Negative
+20,Female,Undergraduate,Other,4.8,Other,Yes,7.0,6.0,Negative
+22,Male,Graduate,Other,4.3,Other,No,7.7,7.0,Positive
+19,Female,Undergraduate,Usa,6.4,Instagram,Yes,5.7,4.0,Negative
+21,Male,Graduate,Uk,5.2,Facebook,Yes,6.4,6.0,Negative
+20,Female,Undergraduate,Australia,4.5,Instagram,No,7.3,7.0,Positive
+22,Male,Graduate,Germany,3.7,Facebook,No,7.8,8.0,Positive
+19,Female,Undergraduate,Other,3.2,Other,No,8.4,8.0,Neutral
+20,Female,Undergraduate,Other,4.7,Other,Yes,7.1,6.0,Negative
+22,Male,Graduate,Other,4.2,Other,No,7.8,7.0,Positive
+19,Female,Undergraduate,Usa,6.6,Tiktok,Yes,5.5,4.0,Negative
+21,Male,Graduate,Uk,5.1,Instagram,Yes,6.5,6.0,Negative
+20,Female,Undergraduate,Australia,4.4,Facebook,No,7.4,7.0,Positive
+22,Male,Graduate,Germany,3.6,Instagram,No,7.9,8.0,Positive
+19,Female,Undergraduate,Other,3.1,Other,No,8.5,8.0,Neutral
+21,Male,Graduate,Other,5.3,Tiktok,Yes,6.8,5.0,Negative
+20,Female,Undergraduate,Other,4.6,Other,Yes,7.2,6.0,Negative
+22,Male,Graduate,Other,4.1,Other,No,7.9,7.0,Positive
+19,Female,Undergraduate,Usa,6.7,Instagram,Yes,5.4,4.0,Negative
+21,Male,Graduate,Uk,5.0,Facebook,Yes,6.6,6.0,Negative
+20,Female,Undergraduate,Australia,4.3,Instagram,No,7.5,7.0,Positive
+22,Male,Graduate,Germany,3.5,Facebook,No,8.0,8.0,Positive
+19,Female,Undergraduate,Other,3.0,Other,No,8.6,8.0,Neutral
+21,Male,Graduate,Other,5.2,Instagram,Yes,6.9,5.0,Negative
+20,Female,Undergraduate,Other,4.5,Other,Yes,7.3,6.0,Negative
+22,Male,Graduate,Other,4.0,Other,No,8.0,7.0,Positive
+19,Female,Undergraduate,Usa,6.8,Tiktok,Yes,5.3,4.0,Negative
+21,Male,Graduate,Uk,4.9,Instagram,Yes,6.7,6.0,Negative
+20,Female,Undergraduate,Australia,4.2,Facebook,No,7.6,7.0,Positive
+22,Male,Graduate,Germany,3.4,Instagram,No,8.1,8.0,Positive
+19,Female,Undergraduate,Other,2.9,Other,No,8.7,8.0,Neutral
+21,Male,Graduate,Other,5.1,Tiktok,Yes,7.0,5.0,Negative
+20,Female,Undergraduate,Other,4.4,Other,Yes,7.4,6.0,Negative
+22,Male,Graduate,Other,3.9,Other,No,8.1,7.0,Positive
+19,Female,Undergraduate,Usa,6.9,Instagram,Yes,5.2,4.0,Negative
+21,Male,Graduate,Uk,4.8,Facebook,Yes,6.8,6.0,Negative
+20,Female,Undergraduate,Australia,4.1,Instagram,No,7.7,7.0,Positive
+22,Male,Graduate,Germany,3.3,Facebook,No,8.2,8.0,Positive
+19,Female,Undergraduate,Other,2.8,Other,No,8.8,8.0,Neutral
+21,Male,Graduate,Other,5.0,Instagram,Yes,7.1,5.0,Negative
+20,Female,Undergraduate,Other,4.3,Other,Yes,7.5,6.0,Negative
+22,Male,Graduate,Other,3.8,Other,No,8.2,7.0,Positive
+19,Female,Undergraduate,Usa,7.0,Tiktok,Yes,5.1,4.0,Negative
+21,Male,Graduate,Uk,4.7,Instagram,Yes,6.9,6.0,Negative
+20,Female,Undergraduate,Australia,4.0,Facebook,No,7.8,7.0,Positive
+22,Male,Graduate,Germany,3.2,Instagram,No,8.3,8.0,Positive
+19,Female,Undergraduate,Other,2.7,Other,No,8.9,8.0,Neutral
+21,Male,Graduate,Other,4.9,Tiktok,Yes,7.2,5.0,Negative
+20,Female,Undergraduate,Other,4.2,Other,Yes,7.6,6.0,Negative
+22,Male,Graduate,Other,3.7,Other,No,8.3,7.0,Positive
+19,Female,Undergraduate,Usa,7.1,Instagram,Yes,5.0,4.0,Negative
+21,Male,Graduate,Uk,4.6,Facebook,Yes,7.0,6.0,Negative
+20,Female,Undergraduate,Australia,3.9,Instagram,No,7.9,7.0,Positive
+22,Male,Graduate,Germany,3.1,Facebook,No,8.4,8.0,Positive
+19,Female,Undergraduate,Spain,5.2,Instagram,Yes,6.8,6.0,Negative
+21,Male,Graduate,Denmark,4.1,Facebook,No,7.8,8.0,Positive
+20,Female,Undergraduate,Other,5.0,Instagram,Yes,7.0,7.0,Negative
+22,Male,Graduate,India,5.8,Whatsapp,Yes,6.5,5.0,Negative
+19,Female,Undergraduate,Other,4.0,Instagram,No,7.9,8.0,Positive
+21,Male,Graduate,Turkey,5.5,Instagram,Yes,6.7,6.0,Negative
+20,Female,Undergraduate,Usa,6.8,Tiktok,Yes,5.5,5.0,Negative
+22,Male,Graduate,Other,5.6,Whatsapp,Yes,6.6,6.0,Negative
+19,Female,Undergraduate,Other,4.5,Instagram,No,7.5,7.0,Positive
+21,Male,Graduate,Canada,5.3,Instagram,Yes,6.9,6.0,Negative
+20,Female,Undergraduate,Spain,5.1,Tiktok,Yes,6.7,6.0,Negative
+22,Male,Graduate,Denmark,3.9,Facebook,No,7.9,8.0,Positive
+19,Female,Undergraduate,Other,4.8,Instagram,Yes,7.1,7.0,Negative
+21,Male,Graduate,India,5.9,Whatsapp,Yes,6.4,5.0,Negative
+20,Female,Undergraduate,Other,3.8,Instagram,No,8.0,8.0,Positive
+22,Male,Graduate,Turkey,5.4,Tiktok,Yes,6.8,6.0,Negative
+19,Female,Undergraduate,Usa,6.9,Instagram,Yes,5.4,5.0,Negative
+21,Male,Graduate,Other,5.7,Whatsapp,Yes,6.5,6.0,Negative
+20,Female,Undergraduate,Other,4.4,Instagram,No,7.6,7.0,Positive
+22,Male,Graduate,Canada,5.2,Tiktok,Yes,7.0,6.0,Negative
+19,Female,Undergraduate,Spain,5.0,Instagram,Yes,6.9,6.0,Negative
+21,Male,Graduate,Denmark,3.8,Facebook,No,8.0,8.0,Positive
+20,Female,Undergraduate,Other,4.7,Tiktok,Yes,7.2,7.0,Negative
+22,Male,Graduate,India,6.0,Whatsapp,Yes,6.3,5.0,Negative
+19,Female,Undergraduate,Other,3.7,Instagram,No,8.1,8.0,Positive
+21,Male,Graduate,Turkey,5.3,Instagram,Yes,6.9,6.0,Negative
+20,Female,Undergraduate,Usa,7.0,Tiktok,Yes,5.3,5.0,Negative
+22,Male,Graduate,Other,5.8,Whatsapp,Yes,6.4,6.0,Negative
+19,Female,Undergraduate,Other,4.3,Instagram,No,7.7,7.0,Positive
+21,Male,Graduate,Canada,5.1,Instagram,Yes,7.1,6.0,Negative
+20,Female,Undergraduate,Spain,4.9,Tiktok,Yes,7.0,6.0,Negative
+22,Male,Graduate,Denmark,3.7,Facebook,No,8.1,8.0,Positive
+19,Female,Undergraduate,Other,4.6,Instagram,Yes,7.3,7.0,Negative
+21,Male,Graduate,India,6.1,Whatsapp,Yes,6.2,5.0,Negative
+20,Female,Undergraduate,Other,3.6,Instagram,No,8.2,8.0,Positive
+22,Male,Graduate,Turkey,5.2,Tiktok,Yes,7.0,6.0,Negative
+19,Female,Undergraduate,Usa,7.1,Instagram,Yes,5.2,5.0,Negative
+21,Male,Graduate,Other,5.9,Whatsapp,Yes,6.3,6.0,Negative
+20,Female,Undergraduate,Other,4.2,Instagram,No,7.8,7.0,Positive
+22,Male,Graduate,Canada,5.0,Tiktok,Yes,7.2,6.0,Negative
+19,Female,Undergraduate,Spain,4.8,Instagram,Yes,7.1,6.0,Negative
+21,Male,Graduate,Denmark,3.6,Facebook,No,8.2,8.0,Positive
+20,Female,Undergraduate,Other,4.5,Tiktok,Yes,7.4,7.0,Negative
+22,Male,Graduate,India,6.2,Whatsapp,Yes,6.1,5.0,Negative
+19,Female,Undergraduate,Other,3.5,Instagram,No,8.3,8.0,Positive
+21,Male,Graduate,Turkey,5.1,Instagram,Yes,7.1,6.0,Negative
+20,Female,Undergraduate,Usa,7.2,Tiktok,Yes,5.1,5.0,Negative
+22,Male,Graduate,Other,6.0,Whatsapp,Yes,6.2,6.0,Negative
+19,Female,Undergraduate,Other,4.1,Instagram,No,7.9,7.0,Positive
+21,Male,Graduate,Canada,4.9,Instagram,Yes,7.3,6.0,Negative
+20,Female,Undergraduate,Spain,4.7,Tiktok,Yes,7.2,6.0,Negative
+22,Male,Graduate,Denmark,3.5,Facebook,No,8.3,8.0,Positive
+19,Female,Undergraduate,Other,4.4,Instagram,Yes,7.5,7.0,Negative
+21,Male,Graduate,India,6.3,Whatsapp,Yes,6.0,5.0,Negative
+20,Female,Undergraduate,Other,3.4,Instagram,No,8.4,8.0,Positive
+22,Male,Graduate,Turkey,5.0,Tiktok,Yes,7.2,6.0,Negative
+19,Female,Undergraduate,Usa,7.3,Instagram,Yes,5.0,5.0,Negative
+21,Male,Graduate,Other,6.1,Whatsapp,Yes,6.1,6.0,Negative
+20,Female,Undergraduate,Other,4.0,Instagram,No,8.0,7.0,Positive
+22,Male,Graduate,Canada,4.8,Tiktok,Yes,7.4,6.0,Negative
+19,Female,Undergraduate,Spain,4.6,Instagram,Yes,7.3,6.0,Negative
+21,Male,Graduate,Denmark,3.4,Facebook,No,8.4,8.0,Positive
+20,Female,Undergraduate,Other,4.3,Tiktok,Yes,7.6,7.0,Negative
+22,Male,Graduate,India,6.4,Whatsapp,Yes,5.9,5.0,Negative
+19,Female,Undergraduate,Other,3.3,Instagram,No,8.5,8.0,Positive
+21,Male,Graduate,Turkey,4.9,Instagram,Yes,7.3,6.0,Negative
+20,Female,Undergraduate,Usa,7.4,Tiktok,Yes,4.9,5.0,Negative
+22,Male,Graduate,Other,6.2,Whatsapp,Yes,6.0,6.0,Negative
+19,Female,Undergraduate,Other,3.9,Instagram,No,8.1,7.0,Positive
+21,Male,Graduate,Canada,4.7,Instagram,Yes,7.5,6.0,Negative
+20,Female,Undergraduate,Spain,4.5,Tiktok,Yes,7.4,6.0,Negative
+22,Male,Graduate,Denmark,3.3,Facebook,No,8.5,8.0,Positive
+19,Female,Undergraduate,Other,4.2,Instagram,Yes,7.7,7.0,Negative
+21,Male,Graduate,India,6.5,Whatsapp,Yes,5.8,5.0,Negative
+20,Female,Undergraduate,Other,3.2,Instagram,No,8.6,8.0,Positive
+22,Male,Graduate,Turkey,4.8,Tiktok,Yes,7.4,6.0,Negative
+19,Female,Undergraduate,Usa,7.5,Instagram,Yes,4.8,5.0,Negative
+21,Male,Graduate,Other,6.3,Whatsapp,Yes,5.9,6.0,Negative
+20,Female,Undergraduate,Other,3.8,Instagram,No,8.2,7.0,Positive
+22,Male,Graduate,Canada,4.6,Tiktok,Yes,7.6,6.0,Negative
+19,Female,Undergraduate,Spain,4.4,Instagram,Yes,7.5,6.0,Negative
+21,Male,Graduate,Denmark,3.2,Facebook,No,8.6,8.0,Positive
+20,Female,Undergraduate,Other,4.1,Tiktok,Yes,7.8,7.0,Negative
+22,Male,Graduate,India,6.6,Whatsapp,Yes,5.7,5.0,Negative
+19,Female,Undergraduate,Other,3.1,Instagram,No,8.7,8.0,Positive
+21,Male,Graduate,Turkey,4.7,Instagram,Yes,7.5,6.0,Negative
+20,Female,Undergraduate,Usa,7.6,Tiktok,Yes,4.7,5.0,Negative
+22,Male,Graduate,Other,6.4,Whatsapp,Yes,5.8,6.0,Negative
+19,Female,Undergraduate,Other,3.7,Instagram,No,8.3,7.0,Positive
+21,Male,Graduate,Canada,4.5,Instagram,Yes,7.7,6.0,Negative
+20,Female,Undergraduate,Spain,4.3,Tiktok,Yes,7.6,6.0,Negative
+22,Male,Graduate,Denmark,3.1,Facebook,No,8.7,8.0,Positive
+19,Female,Undergraduate,Other,4.0,Instagram,Yes,7.9,7.0,Negative
+21,Male,Graduate,India,6.7,Whatsapp,Yes,5.6,5.0,Negative
+20,Female,Undergraduate,Other,3.0,Instagram,No,8.8,8.0,Positive
+22,Male,Graduate,Turkey,4.6,Tiktok,Yes,7.6,6.0,Negative
+19,Female,Undergraduate,Usa,7.7,Instagram,Yes,4.6,5.0,Negative
+21,Male,Graduate,Other,6.5,Whatsapp,Yes,5.7,6.0,Negative
+20,Female,Undergraduate,Other,3.6,Instagram,No,8.4,7.0,Positive
+22,Male,Graduate,Canada,4.4,Tiktok,Yes,7.8,6.0,Negative
+19,Female,Undergraduate,Spain,4.2,Instagram,Yes,7.7,6.0,Negative
+21,Male,Graduate,Denmark,3.0,Facebook,No,8.8,8.0,Positive
+20,Female,Undergraduate,Other,3.9,Tiktok,Yes,8.0,7.0,Negative
+22,Male,Graduate,India,6.8,Whatsapp,Yes,5.5,5.0,Negative
+19,Female,Undergraduate,Other,2.9,Instagram,No,8.9,8.0,Positive
+21,Male,Graduate,Turkey,4.5,Instagram,Yes,7.7,6.0,Negative
+20,Female,Undergraduate,Usa,7.8,Tiktok,Yes,4.5,5.0,Negative
+22,Male,Graduate,Other,6.6,Whatsapp,Yes,5.6,6.0,Negative
+19,Female,Undergraduate,Other,3.5,Instagram,No,8.5,7.0,Positive
+21,Male,Graduate,Canada,4.3,Instagram,Yes,7.9,6.0,Negative
+20,Female,Undergraduate,Spain,4.1,Tiktok,Yes,7.8,6.0,Negative
+22,Male,Graduate,Denmark,2.9,Facebook,No,8.9,8.0,Positive
+19,Female,Undergraduate,Other,3.8,Instagram,Yes,8.1,7.0,Negative
+21,Male,Graduate,India,6.9,Whatsapp,Yes,5.4,5.0,Negative
+20,Female,Undergraduate,Other,2.8,Instagram,No,9.0,8.0,Positive
+22,Male,Graduate,Turkey,4.4,Tiktok,Yes,7.8,6.0,Negative
+19,Female,Undergraduate,Usa,7.9,Instagram,Yes,4.4,5.0,Negative
+21,Male,Graduate,Other,6.7,Whatsapp,Yes,5.5,6.0,Negative
+20,Female,Undergraduate,Other,3.4,Instagram,No,8.6,7.0,Positive
+22,Male,Graduate,Canada,4.2,Tiktok,Yes,8.0,6.0,Negative
+19,Female,Undergraduate,Spain,4.0,Instagram,Yes,7.9,6.0,Negative
+21,Male,Graduate,Denmark,2.8,Facebook,No,9.0,8.0,Positive
+20,Female,Undergraduate,Other,3.7,Tiktok,Yes,8.2,7.0,Negative
+22,Male,Graduate,India,7.0,Whatsapp,Yes,5.3,5.0,Negative
+19,Female,Undergraduate,Other,2.7,Instagram,No,9.1,8.0,Positive
+21,Male,Graduate,Turkey,4.3,Instagram,Yes,7.9,6.0,Negative
+20,Female,Undergraduate,Usa,8.0,Tiktok,Yes,4.3,5.0,Negative
+22,Male,Graduate,Other,6.8,Whatsapp,Yes,5.4,6.0,Negative
+19,Female,Undergraduate,Other,3.3,Instagram,No,8.7,7.0,Positive
+21,Male,Graduate,Canada,4.1,Instagram,Yes,8.1,6.0,Negative
+20,Female,Undergraduate,Spain,3.9,Tiktok,Yes,8.0,6.0,Negative
+22,Male,Graduate,Denmark,2.7,Facebook,No,9.1,8.0,Positive
+19,Female,Undergraduate,Other,3.6,Instagram,Yes,8.3,7.0,Negative
+21,Male,Graduate,India,7.1,Whatsapp,Yes,5.2,5.0,Negative
+20,Female,Undergraduate,Other,2.6,Instagram,No,9.2,8.0,Positive
+22,Male,Graduate,Turkey,4.2,Tiktok,Yes,8.0,6.0,Negative
+19,Female,Undergraduate,Usa,8.1,Instagram,Yes,4.2,5.0,Negative
+21,Male,Graduate,Other,6.9,Whatsapp,Yes,5.3,6.0,Negative
+20,Female,Undergraduate,Other,3.2,Instagram,No,8.8,7.0,Positive
+22,Male,Graduate,Canada,4.0,Tiktok,Yes,8.2,6.0,Negative
+19,Female,Undergraduate,Spain,3.8,Instagram,Yes,8.1,6.0,Negative
+21,Male,Graduate,Denmark,2.6,Facebook,No,9.2,8.0,Positive
+20,Female,Undergraduate,Other,3.5,Tiktok,Yes,8.4,7.0,Negative
+22,Male,Graduate,India,7.2,Whatsapp,Yes,5.1,5.0,Negative
+19,Female,Undergraduate,Other,2.5,Instagram,No,9.3,8.0,Positive
+21,Male,Graduate,Turkey,4.1,Instagram,Yes,8.1,6.0,Negative
+20,Female,Undergraduate,Usa,8.2,Tiktok,Yes,4.1,5.0,Negative
+22,Male,Graduate,Other,7.0,Whatsapp,Yes,5.2,6.0,Negative
+19,Female,Undergraduate,Other,3.1,Instagram,No,8.9,7.0,Positive
+21,Male,Graduate,Canada,3.9,Instagram,Yes,8.3,6.0,Negative
+20,Female,Undergraduate,Spain,3.7,Tiktok,Yes,8.2,6.0,Negative
+22,Male,Graduate,Denmark,2.5,Facebook,No,9.3,8.0,Positive
+19,Female,Undergraduate,Other,3.4,Instagram,Yes,8.5,7.0,Negative
+21,Male,Graduate,India,7.3,Whatsapp,Yes,5.0,5.0,Negative
+20,Female,Undergraduate,Other,2.4,Instagram,No,9.4,8.0,Positive
+22,Male,Graduate,Turkey,4.0,Tiktok,Yes,8.2,6.0,Negative
+19,Female,Undergraduate,Usa,8.3,Instagram,Yes,4.0,5.0,Negative
+21,Male,Graduate,Other,7.1,Whatsapp,Yes,5.1,6.0,Negative
+20,Female,Undergraduate,Other,3.0,Instagram,No,9.0,7.0,Positive
+22,Male,Graduate,Canada,3.8,Tiktok,Yes,8.4,6.0,Negative
+19,Female,Undergraduate,Spain,3.6,Instagram,Yes,8.3,6.0,Negative
+21,Male,Graduate,Denmark,2.4,Facebook,No,9.4,8.0,Positive
+20,Female,Undergraduate,Other,3.3,Tiktok,Yes,8.6,7.0,Negative
+22,Male,Graduate,India,7.4,Whatsapp,Yes,4.9,5.0,Negative
+19,Female,Undergraduate,Other,2.3,Instagram,No,9.5,8.0,Positive
+21,Male,Graduate,Turkey,3.9,Instagram,Yes,8.3,6.0,Negative
+20,Female,Undergraduate,Usa,8.4,Tiktok,Yes,3.9,5.0,Negative
+22,Male,Graduate,Other,7.2,Whatsapp,Yes,5.0,6.0,Negative
+19,Female,Undergraduate,Other,2.9,Instagram,No,9.1,7.0,Positive
+21,Male,Graduate,Canada,3.7,Instagram,Yes,8.5,6.0,Negative
+20,Female,Undergraduate,Spain,3.5,Tiktok,Yes,8.4,6.0,Negative
+22,Male,Graduate,Denmark,2.3,Facebook,No,9.5,8.0,Positive
+19,Female,Undergraduate,Other,3.2,Instagram,Yes,8.7,7.0,Negative
+21,Male,Graduate,India,7.5,Whatsapp,Yes,4.8,5.0,Negative
+20,Female,Undergraduate,Other,2.2,Instagram,No,9.6,8.0,Positive
+22,Male,Graduate,Turkey,3.8,Tiktok,Yes,8.4,6.0,Negative
+19,Female,Undergraduate,Usa,8.5,Instagram,Yes,3.8,5.0,Negative
+21,Male,Graduate,Other,7.3,Whatsapp,Yes,4.9,6.0,Negative
+20,Female,Undergraduate,Other,2.8,Instagram,No,9.2,7.0,Positive
+22,Male,Graduate,Canada,3.6,Tiktok,Yes,8.6,6.0,Negative
+19,Female,Undergraduate,Other,6.2,Whatsapp,Yes,6.3,6.0,Negative
+21,Male,Graduate,Other,4.5,Other,No,7.8,7.0,Positive
+20,Female,Undergraduate,Other,3.8,Instagram,No,8.2,8.0,Positive
+22,Male,Graduate,Other,4.7,Instagram,Yes,7.5,7.0,Negative
+19,Female,Undergraduate,Other,5.1,Tiktok,Yes,7.0,6.0,Negative
+21,Male,Graduate,Other,5.5,Whatsapp,Yes,6.8,6.0,Negative
+20,Female,Undergraduate,Other,6.5,Instagram,Yes,6.5,5.0,Negative
+22,Male,Graduate,Other,4.2,Facebook,No,7.9,7.0,Positive
+19,Female,Undergraduate,India,6.8,Whatsapp,Yes,6.0,5.0,Negative
+21,Male,Graduate,Canada,4.8,Instagram,Yes,7.4,7.0,Negative
+20,Female,Undergraduate,Other,6.1,Instagram,Yes,6.4,6.0,Negative
+22,Male,Graduate,Other,4.4,Other,No,7.9,7.0,Positive
+19,Female,Undergraduate,Other,3.7,Tiktok,No,8.3,8.0,Positive
+21,Male,Graduate,Other,4.6,Instagram,Yes,7.6,7.0,Negative
+20,Female,Undergraduate,Other,5.2,Tiktok,Yes,6.9,6.0,Negative
+22,Male,Graduate,Other,5.6,Whatsapp,Yes,6.7,6.0,Negative
+19,Female,Undergraduate,Other,6.6,Instagram,Yes,6.4,5.0,Negative
+21,Male,Graduate,Other,4.1,Facebook,No,8.0,7.0,Positive
+20,Female,Undergraduate,India,6.9,Whatsapp,Yes,5.9,5.0,Negative
+22,Male,Graduate,Canada,4.7,Tiktok,Yes,7.5,7.0,Negative
+19,Female,Undergraduate,Other,6.0,Whatsapp,Yes,6.5,6.0,Negative
+21,Male,Graduate,Other,4.3,Other,No,8.0,7.0,Positive
+20,Female,Undergraduate,Other,3.6,Instagram,No,8.4,8.0,Positive
+22,Male,Graduate,Other,4.5,Facebook,Yes,7.7,7.0,Negative
+19,Female,Undergraduate,Other,5.3,Tiktok,Yes,6.8,6.0,Negative
+21,Male,Graduate,Other,5.7,Whatsapp,Yes,6.6,6.0,Negative
+20,Female,Undergraduate,Other,6.7,Instagram,Yes,6.3,5.0,Negative
+22,Male,Graduate,Other,4.0,Facebook,No,8.1,7.0,Positive
+19,Female,Undergraduate,India,7.0,Whatsapp,Yes,5.8,5.0,Negative
+21,Male,Graduate,Canada,4.6,Instagram,Yes,7.6,7.0,Negative
+20,Female,Undergraduate,Other,5.9,Tiktok,Yes,6.6,6.0,Negative
+22,Male,Graduate,Other,4.2,Other,No,8.1,7.0,Positive
+19,Female,Undergraduate,Other,3.5,Instagram,No,8.5,8.0,Positive
+21,Male,Graduate,Other,4.4,Facebook,Yes,7.8,7.0,Negative
+20,Female,Undergraduate,Other,5.4,Tiktok,Yes,6.7,6.0,Negative
+22,Male,Graduate,Other,5.8,Whatsapp,Yes,6.5,6.0,Negative
+19,Female,Undergraduate,Other,6.8,Instagram,Yes,6.2,5.0,Negative
+21,Male,Graduate,Other,3.9,Facebook,No,8.2,7.0,Positive
+20,Female,Undergraduate,India,7.1,Whatsapp,Yes,5.7,5.0,Negative
+22,Male,Graduate,Canada,4.5,Tiktok,Yes,7.7,7.0,Negative
+19,Female,Undergraduate,Other,5.8,Whatsapp,Yes,6.7,6.0,Negative
+21,Male,Graduate,Other,4.1,Other,No,8.2,7.0,Positive
+20,Female,Undergraduate,Other,3.4,Instagram,No,8.6,8.0,Positive
+22,Male,Graduate,Other,4.3,Instagram,Yes,7.9,7.0,Negative
+19,Female,Undergraduate,Other,5.5,Tiktok,Yes,6.6,6.0,Negative
+21,Male,Graduate,Other,5.9,Whatsapp,Yes,6.4,6.0,Negative
+20,Female,Undergraduate,Other,6.9,Instagram,Yes,6.1,5.0,Negative
+22,Male,Graduate,Other,3.8,Facebook,No,8.3,7.0,Positive
+19,Female,Undergraduate,India,7.2,Whatsapp,Yes,5.6,5.0,Negative
+21,Male,Graduate,Canada,4.4,Instagram,Yes,7.8,7.0,Negative
+20,Female,Undergraduate,Other,5.7,Tiktok,Yes,6.8,6.0,Negative
+22,Male,Graduate,Other,4.0,Other,No,8.3,7.0,Positive
+19,Female,Undergraduate,Other,3.3,Instagram,No,8.7,8.0,Positive
+21,Male,Graduate,Other,4.2,Facebook,Yes,8.0,7.0,Negative
+20,Female,Undergraduate,Other,5.6,Tiktok,Yes,6.5,6.0,Negative
+22,Male,Graduate,Other,6.0,Whatsapp,Yes,6.3,6.0,Negative
+19,Female,Undergraduate,Other,7.0,Instagram,Yes,6.0,5.0,Negative
+21,Male,Graduate,Other,3.7,Facebook,No,8.4,7.0,Positive
+20,Female,Undergraduate,India,7.3,Whatsapp,Yes,5.5,5.0,Negative
+22,Male,Graduate,Canada,4.3,Tiktok,Yes,7.9,7.0,Negative
+19,Female,Undergraduate,Other,5.6,Whatsapp,Yes,6.9,6.0,Negative
+21,Male,Graduate,Other,3.9,Other,No,8.4,7.0,Positive
+20,Female,Undergraduate,Other,3.2,Instagram,No,8.8,8.0,Positive
+22,Male,Graduate,Other,4.1,Instagram,Yes,8.1,7.0,Negative
+19,Female,Undergraduate,Other,5.7,Tiktok,Yes,6.4,6.0,Negative
+21,Male,Graduate,Other,6.1,Whatsapp,Yes,6.2,6.0,Negative
+20,Female,Undergraduate,Other,7.1,Instagram,Yes,5.9,5.0,Negative
+22,Male,Graduate,Other,3.6,Facebook,No,8.5,7.0,Positive
+19,Female,Undergraduate,India,7.4,Whatsapp,Yes,5.4,5.0,Negative
+21,Male,Graduate,Canada,4.2,Instagram,Yes,8.0,7.0,Negative
+20,Female,Undergraduate,Spain,6.1,Instagram,Yes,7.2,5.0,Negative
+23,Male,Graduate,Denmark,3.8,Twitter,No,7.8,8.0,Positive
+19,Female,Undergraduate,Other,5.5,Tiktok,Yes,6.8,6.0,Negative
+22,Male,Graduate,India,7.2,Facebook,Yes,5.9,4.0,Negative
+21,Female,Undergraduate,Other,4.2,Instagram,No,7.5,7.0,Positive
+24,Male,Graduate,Turkey,6.8,Tiktok,Yes,6.2,5.0,Negative
+20,Female,Undergraduate,Usa,5.9,Instagram,Yes,6.7,6.0,Negative
+22,Male,Graduate,Other,6.5,Facebook,Yes,6.1,5.0,Negative
+19,Female,Undergraduate,Other,4.7,Twitter,No,7.4,7.0,Positive
+23,Male,Graduate,Canada,5.2,Instagram,Yes,7.0,6.0,Negative
+21,Female,Undergraduate,Uk,6.3,Tiktok,Yes,6.4,5.0,Negative
+24,Male,Graduate,Other,4.9,Facebook,No,7.3,7.0,Positive
+20,Female,Undergraduate,Other,6.7,Instagram,Yes,6.0,5.0,Negative
+22,Male,Graduate,Other,5.8,Other,Yes,6.5,6.0,Negative
+19,Female,Undergraduate,Other,4.5,Twitter,No,7.6,8.0,Positive
+23,Male,Graduate,Other,6.4,Facebook,Yes,6.3,5.0,Negative
+21,Female,Undergraduate,Other,4.1,Instagram,No,7.7,7.0,Positive
+24,Male,Graduate,Spain,6.6,Tiktok,Yes,6.2,5.0,Negative
+20,Female,Undergraduate,Denmark,4.4,Instagram,No,7.4,7.0,Positive
+22,Male,Graduate,Other,5.7,Twitter,Yes,6.8,6.0,Negative
+19,Female,Undergraduate,India,7.0,Instagram,Yes,5.8,4.0,Negative
+23,Male,Graduate,Other,4.3,Facebook,No,7.5,7.0,Positive
+21,Female,Undergraduate,Turkey,6.9,Tiktok,Yes,6.1,5.0,Negative
+24,Male,Graduate,Usa,5.6,Instagram,Yes,6.9,6.0,Negative
+20,Female,Undergraduate,Other,6.2,Facebook,Yes,6.3,5.0,Negative
+21,Male,Undergraduate,Other,5.8,Instagram,Yes,6.7,6.0,Negative
+23,Female,Graduate,Canada,4.9,Tiktok,No,7.3,7.0,Positive
+20,Male,Undergraduate,Uk,6.4,Facebook,Yes,6.2,5.0,Negative
+22,Female,Graduate,Other,5.1,Twitter,No,7.1,7.0,Positive
+19,Male,Undergraduate,Other,6.7,Instagram,Yes,6.0,4.0,Negative
+24,Female,Graduate,Other,5.5,Other,Yes,6.8,6.0,Negative
+21,Male,Undergraduate,Other,4.3,Twitter,No,7.6,8.0,Positive
+23,Female,Graduate,Other,6.2,Instagram,Yes,6.4,5.0,Negative
+20,Male,Undergraduate,Other,4.5,Facebook,No,7.4,7.0,Positive
+22,Female,Graduate,Spain,6.3,Tiktok,Yes,6.3,5.0,Negative
+19,Male,Undergraduate,Denmark,4.7,Instagram,No,7.2,7.0,Positive
+24,Female,Graduate,Other,5.9,Twitter,Yes,6.6,6.0,Negative
+21,Male,Undergraduate,India,7.1,Facebook,Yes,5.7,4.0,Negative
+23,Female,Graduate,Other,4.4,Instagram,No,7.4,7.0,Positive
+20,Male,Undergraduate,Turkey,6.6,Tiktok,Yes,6.2,5.0,Negative
+22,Female,Graduate,Usa,5.4,Instagram,Yes,6.9,6.0,Negative
+19,Male,Undergraduate,Other,6.5,Facebook,Yes,6.1,5.0,Negative
+24,Female,Graduate,Other,4.8,Twitter,No,7.3,7.0,Positive
+21,Male,Undergraduate,Canada,5.7,Instagram,Yes,6.7,6.0,Negative
+23,Female,Graduate,Uk,6.1,Tiktok,Yes,6.4,5.0,Negative
+20,Male,Undergraduate,Other,4.6,Facebook,No,7.2,7.0,Positive
+22,Female,Graduate,Other,6.8,Instagram,Yes,5.9,4.0,Negative
+19,Male,Undergraduate,Other,5.6,Other,Yes,6.8,6.0,Negative
+24,Female,Graduate,Other,4.2,Twitter,No,7.5,8.0,Positive
+21,Male,Undergraduate,Other,6.3,Tiktok,Yes,6.3,5.0,Negative
+23,Female,Graduate,Other,4.4,Instagram,No,7.4,7.0,Positive
+20,Male,Undergraduate,Spain,6.5,Facebook,Yes,6.2,5.0,Negative
+22,Female,Graduate,Denmark,4.6,Twitter,No,7.3,7.0,Positive
+19,Male,Undergraduate,Other,5.8,Instagram,Yes,6.6,6.0,Negative
+24,Female,Graduate,India,7.0,Tiktok,Yes,5.8,4.0,Negative
+21,Male,Undergraduate,Other,4.5,Facebook,No,7.3,7.0,Positive
+23,Female,Graduate,Turkey,6.7,Instagram,Yes,6.1,5.0,Negative
+20,Male,Undergraduate,Usa,5.5,Twitter,Yes,6.8,6.0,Negative
+22,Female,Graduate,Other,6.4,Facebook,Yes,6.2,5.0,Negative
+19,Male,Undergraduate,Other,4.7,Instagram,No,7.2,7.0,Positive
+24,Female,Graduate,Canada,5.6,Tiktok,Yes,6.7,6.0,Negative
+21,Male,Undergraduate,Uk,6.2,Facebook,Yes,6.3,5.0,Negative
+23,Female,Graduate,Other,4.8,Twitter,No,7.1,7.0,Positive
+20,Male,Undergraduate,Other,6.9,Instagram,Yes,5.9,4.0,Negative
+22,Female,Graduate,Other,5.7,Other,Yes,6.7,6.0,Negative
+19,Male,Undergraduate,Other,4.4,Twitter,No,7.4,8.0,Positive
+24,Female,Graduate,Other,6.1,Tiktok,Yes,6.4,5.0,Negative
+21,Male,Undergraduate,Other,4.3,Instagram,No,7.5,7.0,Positive
+23,Female,Graduate,Spain,6.4,Facebook,Yes,6.2,5.0,Negative
+20,Male,Undergraduate,Denmark,4.5,Twitter,No,7.3,7.0,Positive
+22,Female,Graduate,Other,5.9,Instagram,Yes,6.5,6.0,Negative
+19,Male,Undergraduate,India,7.2,Tiktok,Yes,5.7,4.0,Negative
+24,Female,Graduate,Other,4.6,Facebook,No,7.2,7.0,Positive
+21,Male,Undergraduate,Turkey,6.8,Instagram,Yes,6.0,5.0,Negative
+23,Female,Graduate,Usa,5.3,Twitter,Yes,6.8,6.0,Negative
+22,Male,Graduate,Other,6.3,Facebook,Yes,6.2,5.0,Negative
+20,Female,Undergraduate,Other,4.8,Instagram,No,7.1,7.0,Positive
+23,Male,Graduate,Canada,5.7,Tiktok,Yes,6.6,6.0,Negative
+21,Female,Undergraduate,Uk,6.2,Twitter,Yes,6.3,5.0,Negative
+24,Male,Graduate,Other,4.7,Facebook,No,7.2,7.0,Positive
+19,Female,Undergraduate,Other,6.8,Instagram,Yes,5.9,4.0,Negative
+22,Male,Graduate,Other,5.6,Other,Yes,6.7,6.0,Negative
+20,Female,Undergraduate,Other,4.3,Twitter,No,7.5,8.0,Positive
+23,Male,Graduate,Other,6.2,Tiktok,Yes,6.3,5.0,Negative
+21,Female,Undergraduate,Other,4.4,Instagram,No,7.4,7.0,Positive
+24,Male,Graduate,Spain,6.5,Facebook,Yes,6.1,5.0,Negative
+19,Female,Undergraduate,Denmark,4.6,Twitter,No,7.3,7.0,Positive
+22,Male,Graduate,Other,5.8,Instagram,Yes,6.6,6.0,Negative
+20,Female,Undergraduate,India,7.1,Tiktok,Yes,5.8,4.0,Negative
+23,Male,Graduate,Other,4.5,Facebook,No,7.3,7.0,Positive
+21,Female,Undergraduate,Turkey,6.7,Instagram,Yes,6.0,5.0,Negative
+24,Male,Graduate,Usa,5.4,Twitter,Yes,6.8,6.0,Negative
+19,Female,Undergraduate,Other,6.4,Tiktok,Yes,6.2,5.0,Negative
+22,Male,Graduate,Other,4.7,Facebook,No,7.2,7.0,Positive
+20,Female,Undergraduate,Canada,5.6,Instagram,Yes,6.7,6.0,Negative
+23,Male,Graduate,Uk,6.3,Twitter,Yes,6.2,5.0,Negative
+21,Female,Undergraduate,Other,4.8,Tiktok,No,7.1,7.0,Positive
+24,Male,Graduate,Other,6.9,Instagram,Yes,5.9,4.0,Negative
+19,Female,Undergraduate,Other,5.7,Other,Yes,6.7,6.0,Negative
+22,Male,Graduate,Other,4.4,Twitter,No,7.4,8.0,Positive
+20,Female,Undergraduate,Other,6.1,Facebook,Yes,6.4,5.0,Negative
+23,Male,Graduate,Other,4.3,Instagram,No,7.5,7.0,Positive
+21,Female,Undergraduate,Spain,6.4,Tiktok,Yes,6.2,5.0,Negative
+24,Male,Graduate,Denmark,4.5,Twitter,No,7.3,7.0,Positive
+19,Female,Undergraduate,Other,5.9,Instagram,Yes,6.5,6.0,Negative
+22,Male,Graduate,India,7.2,Facebook,Yes,5.7,4.0,Negative
+20,Female,Undergraduate,Other,4.6,Tiktok,No,7.2,7.0,Positive
+23,Male,Graduate,Turkey,6.8,Instagram,Yes,6.0,5.0,Negative
+21,Female,Undergraduate,Usa,5.3,Twitter,Yes,6.8,6.0,Negative
+24,Male,Graduate,Other,6.2,Facebook,Yes,6.3,5.0,Negative
+19,Female,Undergraduate,Other,4.7,Instagram,No,7.2,7.0,Positive
+22,Male,Graduate,Canada,5.8,Tiktok,Yes,6.6,6.0,Negative
+20,Female,Undergraduate,Uk,6.1,Twitter,Yes,6.4,5.0,Negative
+23,Male,Graduate,Other,4.8,Facebook,No,7.1,7.0,Positive
+21,Female,Undergraduate,Other,6.7,Instagram,Yes,6.0,4.0,Negative
+24,Male,Graduate,Other,5.5,Other,Yes,6.8,6.0,Negative
+19,Female,Undergraduate,Other,4.2,Twitter,No,7.5,8.0,Positive
+22,Male,Graduate,Other,6.3,Tiktok,Yes,6.2,5.0,Negative
+20,Female,Undergraduate,Other,4.4,Instagram,No,7.4,7.0,Positive
+23,Male,Graduate,Spain,6.5,Facebook,Yes,6.1,5.0,Negative
+21,Female,Undergraduate,Denmark,4.6,Twitter,No,7.3,7.0,Positive
+24,Male,Graduate,Other,5.9,Instagram,Yes,6.5,6.0,Negative
+19,Female,Undergraduate,India,7.0,Tiktok,Yes,5.8,4.0,Negative
+22,Male,Graduate,Other,4.5,Facebook,No,7.3,7.0,Positive
+20,Female,Undergraduate,Turkey,6.6,Instagram,Yes,6.1,5.0,Negative
+23,Male,Graduate,Usa,5.5,Twitter,Yes,6.7,6.0,Negative
+21,Female,Undergraduate,Other,6.3,Tiktok,Yes,6.2,5.0,Negative
+24,Male,Graduate,Other,4.8,Facebook,No,7.1,7.0,Positive
+19,Female,Undergraduate,Canada,5.7,Instagram,Yes,6.6,6.0,Negative
+22,Male,Graduate,Uk,6.2,Twitter,Yes,6.3,5.0,Negative
+20,Female,Undergraduate,Other,4.7,Tiktok,No,7.2,7.0,Positive
+23,Male,Graduate,Other,6.8,Instagram,Yes,5.9,4.0,Negative
+21,Female,Undergraduate,Other,5.6,Other,Yes,6.7,6.0,Negative
+24,Male,Graduate,Other,4.3,Twitter,No,7.5,8.0,Positive
+19,Female,Undergraduate,Other,6.2,Facebook,Yes,6.3,5.0,Negative
