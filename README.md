@@ -75,6 +75,70 @@ mental-health-ai/
     └── ci-cd.yml
 ```
 
-## 6. How to Run (filled in as the project progresses)
-Setup, training, MLflow, API, Docker, and Kubernetes instructions will be
-added to this README as each phase is completed.
+## 6. How to Run
+
+### Prerequisites
+- Ubuntu 22.04/24.04/26.04 LTS
+- Python 3.11
+- Docker
+- Minikube
+- kubectl
+
+### Step 1 — Clone the Repository
+```bash
+git clone https://github.com/emaanaslam946-lgtm/mental-health-ai.git
+cd mental-health-ai
+```
+
+### Step 2 — Create Virtual Environment
+```bash
+python3.11 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+### Step 3 — Data Cleaning and Preprocessing
+```bash
+python src/data_cleaning.py
+python src/data_preprocessing.py
+```
+
+### Step 4 — Train Models
+```bash
+python training/train_v1_baseline.py
+python training/train_v2_improved.py
+python training/evaluate.py
+```
+
+### Step 5 — View MLflow Results
+```bash
+mlflow ui
+# Open http://127.0.0.1:5000
+```
+
+### Step 6 — Run FastAPI Server
+```bash
+uvicorn deployment.app:app --reload --host 0.0.0.0 --port 8000
+# Open http://127.0.0.1:8000/docs
+```
+
+### Step 7 — Docker
+```bash
+docker build -t mental-health-ai:v1 .
+docker run -p 8000:8000 mental-health-ai:v1
+```
+
+### Step 8 — Kubernetes
+```bash
+minikube start --driver=docker
+kubectl apply -f kubernetes/deployment.yaml
+kubectl apply -f kubernetes/service.yaml
+kubectl get pods
+kubectl get services
+```
+
+### Model Results
+| Model | Accuracy | F1 Score |
+|---|---|---|
+| Model v1 Baseline | 82.81% | 0.8232 |
+| Model v2 Improved | 84.77% | 0.8437 |
