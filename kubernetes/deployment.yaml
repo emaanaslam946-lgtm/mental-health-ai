@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mental-health-ai
+  labels:
+    app: mental-health-ai
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: mental-health-ai
+  template:
+    metadata:
+      labels:
+        app: mental-health-ai
+    spec:
+      containers:
+      - name: mental-health-ai
+        image: python:3.11-slim
+        ports:
+        - containerPort: 8000
+        command: ["python", "-m", "http.server", "8000"]
